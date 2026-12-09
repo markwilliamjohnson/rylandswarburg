@@ -1,0 +1,5308 @@
+{
+  "records": [
+    {
+      "id": "vesalius",
+      "title": "Vesalius — On the Fabric of the Human Body",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Body",
+      "date": "16th century",
+      "description": "The anatomical plate reproduced by the Rylands medicine guide makes muscle structure legible through a carefully staged human figure.",
+      "question": "What choices make a dissected body appear alive and intelligible?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-medicine/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Preview",
+      "locator": "R51228"
+    },
+    {
+      "id": "herbal",
+      "title": "A boke of the propertes of herbes",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Action"
+      ],
+      "topic": "Plants",
+      "date": "c.1548",
+      "description": "An English herbal links plant recognition with practical therapeutic knowledge and the circulation of print.",
+      "question": "What is the relationship between recognising a plant and trusting its reported effects?",
+      "catalogue": "https://www.librarysearch.manchester.ac.uk/permalink/44MAN_INST/elks2a/alma9914670604401631",
+      "catalogueType": "Item catalogue record",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/PR-PARK-00318",
+      "status": "Item",
+      "locator": "Medical Print (pre-1701) 318; John Rylands Library, Deansgate; London: John Waley, c.1548"
+    },
+    {
+      "id": "spratt",
+      "title": "George Spratt — Obstetric tables",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Action"
+      ],
+      "topic": "Reproduction",
+      "date": "1835",
+      "description": "Layered dissected plates in an obstetric teaching book turn a three-dimensional bodily process into a sequence of views.",
+      "question": "What does a paper model make possible, and what does it conceal about childbirth?",
+      "catalogue": "https://www.librarysearch.manchester.ac.uk/permalink/44MAN_INST/elks2a/alma992976922311001631",
+      "catalogueType": "Item catalogue record",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/PR-MANM-M-00005-00001-S-00024-00001",
+      "status": "Item",
+      "locator": "M5.1 S24, volume 1; Main Library Special Collections; London: John Churchill, 1835"
+    },
+    {
+      "id": "galen",
+      "title": "Galen — On the Usefulness of the Parts of the Body",
+      "level": "Object",
+      "lenses": [
+        "Word",
+        "Orientation",
+        "Image"
+      ],
+      "topic": "Body",
+      "date": "Probably late 17th century (manuscript)",
+      "description": "An Arabic translation by Ḥunayn ibn Isḥāq of Galen’s account of the usefulness of bodily parts survives in this manuscript. Seventeen sections organise the body by parts and functions.",
+      "question": "How does a claim about the usefulness of a part shape what an observer sees?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-medicine/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MS-ARABIC-00780/6",
+      "status": "Item",
+      "locator": "Arabic MS 780"
+    },
+    {
+      "id": "body-soul",
+      "title": "De corpore et anima; De complexionum cognitione",
+      "level": "Object",
+      "lenses": [
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Mind",
+      "date": "1497",
+      "description": "Produced in German-speaking lands, the Latin manuscript contains medical drawings and marginal notes. It connects body, soul, complexion and sensation.",
+      "question": "How have boundaries between bodily and mental processes changed?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-medicine/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MS-LATIN-00500/6",
+      "status": "Item",
+      "locator": "Latin MS 500"
+    },
+    {
+      "id": "fuchs",
+      "title": "Leonhart Fuchs — New Kreüterbüch",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Plants",
+      "date": "1543",
+      "description": "Botanical illustration offers a way to compare plants across descriptions. The science guide identifies this edition among its holdings.",
+      "question": "When does an illustration become a classificatory instrument?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876711901631",
+      "catalogueType": "Collection record",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "Search title in Library Search"
+    },
+    {
+      "id": "thornton",
+      "title": "Robert Thornton — Temple of Flora",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Orientation"
+      ],
+      "topic": "Plants",
+      "date": "1799–1807",
+      "description": "Botanical plates invite comparison between aesthetic composition and the scientific ordering of plants.",
+      "question": "Does beauty help or interfere with distinguishing biological forms?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876711901631",
+      "catalogueType": "Collection record",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "Search title in Library Search"
+    },
+    {
+      "id": "linnaeus",
+      "title": "Linnaeus — works represented at Rylands",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Orientation",
+        "Image"
+      ],
+      "topic": "Plants",
+      "date": "18th century",
+      "description": "The science guide confirms major works by Linnaeus, without specifying a single edition here.",
+      "question": "What is lost and gained when living variation is organised into named categories?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-science-technology/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "Search author and title; verify edition"
+    },
+    {
+      "id": "darwin",
+      "title": "Darwin — works represented at Rylands",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Evolution",
+      "date": "19th century",
+      "description": "The science guide confirms major works by Darwin. Use them to compare classification with historical transformation.",
+      "question": "How does a branching history change the meaning of biological similarity?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-science-technology/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "Search author and title; verify edition"
+    },
+    {
+      "id": "natural",
+      "title": "Natural History and Ornithology Printed Works",
+      "level": "Collection",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Evolution",
+      "date": "Early modern–19th century",
+      "description": "Printed natural histories include work by Audubon, Bewick, Buffon and Gould, alongside botanical publications.",
+      "question": "Compare the same kind of organism across illustrated books: what counts as a difference?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876711901631",
+      "catalogueType": "Collection record",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "baker",
+      "title": "Henry Baker Papers",
+      "level": "Collection",
+      "lenses": [
+        "Image",
+        "Orientation",
+        "Word"
+      ],
+      "topic": "Microscopy",
+      "date": "18th century",
+      "description": "The papers illuminate early microscopy and the observation of specimens.",
+      "question": "How does a new instrument create both new observations and new uncertainties?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876716901631",
+      "catalogueType": "Collection record",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "hickson",
+      "title": "Sydney Hickson Papers",
+      "level": "Collection",
+      "lenses": [
+        "Image",
+        "Orientation",
+        "Word"
+      ],
+      "topic": "Evolution",
+      "date": "19th–20th century",
+      "description": "The marine zoologist's notebooks include observations from an expedition to Sulawesi.",
+      "question": "How are observations made during travel transformed into scientific categories?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876613301631",
+      "catalogueType": "Collection record",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "wardlaw",
+      "title": "Claude Wilson Wardlaw Papers",
+      "level": "Collection",
+      "lenses": [
+        "Orientation",
+        "Action",
+        "Word"
+      ],
+      "topic": "Plants",
+      "date": "20th century",
+      "description": "Tropical botany and colonial economic botany connect biological knowledge to agriculture, geography and power.",
+      "question": "Whose purposes determined which plants and diseases became research priorities?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876608901631",
+      "catalogueType": "Collection record",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "marshall",
+      "title": "Arthur Milnes Marshall Papers",
+      "level": "Collection",
+      "lenses": [
+        "Orientation",
+        "Image",
+        "Word"
+      ],
+      "topic": "Evolution",
+      "date": "19th century",
+      "description": "A named scientific archive provides a route into zoological research and the teaching of development.",
+      "question": "How does embryology change the unit of comparison from adult form to development?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-science-technology/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "museum",
+      "title": "Manchester Museum Archive",
+      "level": "Collection",
+      "lenses": [
+        "Image",
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Evolution",
+      "date": "19th century onwards",
+      "description": "The archive includes records of the Manchester Natural History Society, a contributor to specimen collecting.",
+      "question": "How do museums convert specimens into durable public knowledge?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-science-technology/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/collections/museum",
+      "status": "Related digital collection",
+      "locator": "Museum digital collection is not the archive"
+    },
+    {
+      "id": "botanical",
+      "title": "Royal Botanical and Horticultural Society of Manchester and the Northern Counties Archive",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Image",
+        "Orientation"
+      ],
+      "topic": "Plants",
+      "date": "1827 onwards",
+      "description": "The society's botanical gardens connected plant collections with civic life.",
+      "question": "How did gardens organise what a city could learn about nature?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-science-technology/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "dalton",
+      "title": "John Dalton Manuscripts",
+      "level": "Collection",
+      "lenses": [
+        "Orientation",
+        "Word",
+        "Image"
+      ],
+      "topic": "Matter",
+      "date": "Late 18th–19th century",
+      "description": "Notebooks, lectures and correspondence document research across chemistry, weather and other physical sciences.",
+      "question": "How can a proposed invisible structure be warranted through observations?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876597001631",
+      "catalogueType": "Collection record",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "frankland",
+      "title": "Frankland Papers",
+      "level": "Collection",
+      "lenses": [
+        "Orientation",
+        "Action",
+        "Word"
+      ],
+      "topic": "Environment",
+      "date": "19th–20th century",
+      "description": "Family papers link chemistry with public health chemistry and bacteriology through Percy and Grace Frankland.",
+      "question": "How does a chemical measurement become a reason to intervene in water quality?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876703601631",
+      "catalogueType": "Collection record",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "roscoe",
+      "title": "Henry Roscoe Papers",
+      "level": "Collection",
+      "lenses": [
+        "Orientation",
+        "Word",
+        "Action"
+      ],
+      "topic": "Matter",
+      "date": "19th–20th century",
+      "description": "Lecture notes and correspondence provide evidence of chemistry's research networks and professional formation.",
+      "question": "How did institutional training influence the standards of scientific explanation?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-science-technology/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "partington",
+      "title": "Partington Collection",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Matter",
+      "date": "18th–20th century strengths",
+      "description": "Printed histories and foundational works in chemistry allow changes in concepts of matter to be compared.",
+      "question": "What evidence distinguishes an obsolete explanation from a productive one?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-science-technology/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "dawkins",
+      "title": "Sir William Boyd Dawkins Papers",
+      "level": "Collection",
+      "lenses": [
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Environment",
+      "date": "19th–20th century",
+      "description": "Geological consulting papers connect geology with water supply, sewerage and industrial development.",
+      "question": "Where do geological knowledge and municipal health decisions meet?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-science-technology/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "medicalprint",
+      "title": "Medical Printed Collections",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Image",
+        "Orientation"
+      ],
+      "topic": "Body",
+      "date": "15th–20th centuries",
+      "description": "Around 70,000 items, with major strengths in medical classics, education and obstetrics. Pre-1800 items at Deansgate; later printed collections and pamphlets at Main Library.",
+      "question": "What changes when we compare the same medical problem across centuries of publication?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876711501631",
+      "catalogueType": "Collection record",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/collections/historyofmedicine_manuscript",
+      "status": "Digital selection",
+      "locator": ""
+    },
+    {
+      "id": "medicalms",
+      "title": "Medical Manuscripts Collection",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Image",
+        "Action"
+      ],
+      "topic": "Body",
+      "date": "16th–20th centuries",
+      "description": "Lecture notes, case books, diaries and pharmacopoeias document the making and teaching of medical knowledge.",
+      "question": "How does the language of a student's notebook differ from that of a published textbook?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876602501631",
+      "catalogueType": "Collection record",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "bullock",
+      "title": "Bullock Collection",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Body",
+      "date": "16th century onwards",
+      "description": "Italian medical texts offer a route into the transnational circulation of medical learning.",
+      "question": "What changes when medical terms travel across languages and institutions?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-medicine/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "arabic",
+      "title": "Arabic Manuscripts",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Orientation",
+        "Image"
+      ],
+      "topic": "Traditions",
+      "date": "Around 1,000 years",
+      "description": "The collection contains scientific, medical and philosophical manuscripts alongside other genres. Only a fraction is digitised.",
+      "question": "How does the history of translation complicate the idea of a single origin of scientific knowledge?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-medicine/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/collections/arabic",
+      "status": "Digital selection",
+      "locator": ""
+    },
+    {
+      "id": "hebrew",
+      "title": "Hebrew Manuscripts and Cairo Genizah",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Traditions",
+      "date": "Medieval–modern",
+      "description": "The medicine guide identifies Hebrew and Genizah materials; the Hebrew digital collection offers a partial window into related traditions.",
+      "question": "How do fragments and everyday writing change our understanding of healing?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-medicine/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/collections/hebrew",
+      "status": "Related digital collection",
+      "locator": "Hebrew digital collection does not represent all Genizah material"
+    },
+    {
+      "id": "persian",
+      "title": "Persian Manuscripts",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Orientation",
+        "Image"
+      ],
+      "topic": "Traditions",
+      "date": "Historical",
+      "description": "Medical texts appear within a much wider collection of Persian manuscripts.",
+      "question": "How can scholars distinguish translation, commentary and local practice?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-medicine/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/collections/persian",
+      "status": "Digital selection",
+      "locator": ""
+    },
+    {
+      "id": "greek",
+      "title": "Greek, Latin, Irish and Turkish manuscript traditions",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Traditions",
+      "date": "Medieval–modern",
+      "description": "The medical subject guide directs readers to multiple manuscript traditions. Search each named collection separately.",
+      "question": "Which concepts of illness survive changes in script and language?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-medicine/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "Separate collections grouped here for discovery"
+    },
+    {
+      "id": "elliot",
+      "title": "Grafton Elliot Smith Papers",
+      "level": "Collection",
+      "lenses": [
+        "Orientation",
+        "Image",
+        "Word"
+      ],
+      "topic": "Mind",
+      "date": "c.1900–1969",
+      "description": "Anatomy, human evolution and cultural diffusion are represented in papers including anatomical illustrations. Treat controversial historical claims critically.",
+      "question": "When does a visual analogy become an unwarranted theory of cultural origins?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876729801631",
+      "catalogueType": "Collection record",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "campion",
+      "title": "George Campion Papers",
+      "level": "Collection",
+      "lenses": [
+        "Orientation",
+        "Word"
+      ],
+      "topic": "Mind",
+      "date": "19th–20th century",
+      "description": "Correspondence with Elliot Smith concerns neurophysiology and consciousness; the Elliot Smith entry links to the archive.",
+      "question": "How does an account of neural structure become an account of experience?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876729801631",
+      "catalogueType": "Collection record",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "Follow Campion finding aid in linked entry"
+    },
+    {
+      "id": "jefferson",
+      "title": "Sir Geoffrey Jefferson Papers",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Orientation",
+        "Word"
+      ],
+      "topic": "Mind",
+      "date": "20th century",
+      "description": "A neurosurgical archive brings questions of brain function into clinical practice.",
+      "question": "How does clinical intervention test or challenge a theory of mind?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-medicine/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "isherwood",
+      "title": "Ian Isherwood Papers",
+      "level": "Collection",
+      "lenses": [
+        "Image",
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Body",
+      "date": "20th–21st century",
+      "description": "Diagnostic radiology connects technical image production to medical judgement.",
+      "question": "What is the difference between seeing a feature and diagnosing a patient?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-medicine/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "platt",
+      "title": "Sir Harry Platt Papers",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Image",
+        "Word"
+      ],
+      "topic": "Body",
+      "date": "20th century",
+      "description": "Orthopaedic surgery provides a route into specialised practice and institutional development.",
+      "question": "How do judgements of bodily function enter the organisation of care?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-medicine/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "charnley",
+      "title": "John Charnley Collection",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Orientation",
+        "Image"
+      ],
+      "topic": "Body",
+      "date": "20th century",
+      "description": "Named Rylands collection; search the A–Z catalogue for archival and printed material related to orthopaedic innovation.",
+      "question": "How do materials, engineering and patient outcomes reshape surgical practice?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "mmc",
+      "title": "Manchester Medical Collection",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Population",
+      "date": "1727 onwards",
+      "description": "Approximately 30,000 documents cover regional practitioners, hospitals, public health, nursing and disease. Main Library.",
+      "question": "What different histories of the same illness emerge from hospital and municipal records?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876601901631",
+      "catalogueType": "Collection record",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "MMC; MMC/1 publications; MMC/2 biographical files"
+    },
+    {
+      "id": "mms",
+      "title": "Manchester Medical Society Archive",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Population",
+      "date": "1834 onwards",
+      "description": "Minutes, reports, membership and library records trace the collective organisation of medical knowledge. Main Library.",
+      "question": "How do professional societies turn individual observations into shared standards?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876602801631",
+      "catalogueType": "Collection record",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "moh",
+      "title": "Society of Medical Officers of Health, North Western Branch Archive",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Population",
+      "date": "1875–1981",
+      "description": "Minutes, correspondence and accounts document professional debates about infection, pollution, food and child welfare. Main Library.",
+      "question": "How do local observations become collective priorities and policy proposals?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876730001631",
+      "catalogueType": "Collection record",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "stirland",
+      "title": "Stirland Public Health Collection",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Orientation",
+        "Word"
+      ],
+      "topic": "Population",
+      "date": "1842–1994",
+      "description": "Material collected by microbiologists illuminates public health laboratories and the relationship between bacteriology and municipal services. Main Library.",
+      "question": "What changed when disease prevention became connected to laboratory practice?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876729701631",
+      "catalogueType": "Collection record",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "hird",
+      "title": "Samuel Hird Papers",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Work",
+      "date": "19th–20th century",
+      "description": "Factory inspection provides an entry into the history of industrial health.",
+      "question": "How did observations of work become evidence for protection or regulation?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876595401631",
+      "catalogueType": "Collection record",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "factory",
+      "title": "Association of Certifying Factory Surgeons Archive",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Word"
+      ],
+      "topic": "Work",
+      "date": "Historical archive",
+      "description": "The archive provides a route into medical assessment and industrial regulation. Main Library.",
+      "question": "How was fitness for employment defined, assessed and contested?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876604701631",
+      "catalogueType": "Collection record",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "stopes",
+      "title": "Marie Stopes and Birth Control Collection",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Reproduction",
+      "date": "19th–20th century",
+      "description": "Around 600 items include editions of Stopes's publications and books from a birth-control society. Read alongside the history of eugenics and reproductive rights. Main Library.",
+      "question": "How can scientific authority support both autonomy and coercion?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876720001631",
+      "catalogueType": "Collection record",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "henshaws",
+      "title": "Henshaws (Henshaw’s Society for Blind People) Archive",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Disability",
+      "date": "19th–20th century",
+      "description": "Charitable records illuminate education and welfare for blind and partially sighted people.",
+      "question": "How does disability appear differently in clinical and social records?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-medicine/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "deaf",
+      "title": "Deaf Education Collection",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Disability",
+      "date": "15th–20th centuries",
+      "description": "Printed works document historical approaches to deaf education.",
+      "question": "How do communication practices influence participation and definitions of ability?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-medicine/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "paediatric",
+      "title": "Manchester Paediatric Club Archive",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Word"
+      ],
+      "topic": "Population",
+      "date": "20th century",
+      "description": "Professional organisation around child health provides a comparison with other medical specialisms.",
+      "question": "How are children's health concerns distinguished from those of adults?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-medicine/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "pathology",
+      "title": "Pathological Society of Manchester Archive",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Orientation",
+        "Image"
+      ],
+      "topic": "Microscopy",
+      "date": "Historical archive",
+      "description": "Records of a specialist medical society offer a route into the organisation of pathological knowledge.",
+      "question": "How do tissue observations become shared diagnostic categories?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-medicine/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "obgyn",
+      "title": "North of England Obstetrical and Gynaecological Society Archive",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Word",
+        "Image"
+      ],
+      "topic": "Reproduction",
+      "date": "Historical archive",
+      "description": "Professional records allow comparison between obstetric teaching and the organisation of clinical expertise.",
+      "question": "Whose accounts of childbirth enter the professional archive?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-medicine/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "pharma",
+      "title": "Manchester Pharmaceutical Association Archive",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Plants",
+      "date": "Historical archive",
+      "description": "The science guide lists this archive as a route into pharmaceutical professional practice.",
+      "question": "How did practical knowledge of substances become standardised?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-science-technology/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "endoscope",
+      "title": "Cruise Endoscope and Phantom Larynx",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Body",
+      "date": "1865 and 1970",
+      "description": "An instrument and a teaching model in the Museum of Medicine and Health exhibition show how internal bodily spaces became observable and teachable.",
+      "question": "What does an instrument add to the observer's judgement?",
+      "catalogue": "https://www.digitalexhibitions.manchester.ac.uk/s/instruments-of-change/page/introduction",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "https://www.digitalexhibitions.manchester.ac.uk/s/instruments-of-change/page/seeing-within",
+      "status": "Digital exhibition",
+      "locator": "MMH.1970.76 (endoscope); related university museum"
+    },
+    {
+      "id": "anatomytheatre",
+      "title": "Anatomy of Teaching exhibition",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Action",
+        "Word"
+      ],
+      "topic": "Body",
+      "date": "19th–20th century",
+      "description": "Images and stories of Manchester anatomy education include the anatomy theatre and a student medal.",
+      "question": "How do buildings organise who can see, learn and participate?",
+      "catalogue": "https://www.digitalexhibitions.manchester.ac.uk/s/instruments-of-change/page/introduction",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "https://www.digitalexhibitions.manchester.ac.uk/s/instruments-of-change/page/teaching-anatomy",
+      "status": "Digital exhibition",
+      "locator": "Related university museum and library material"
+    },
+    {
+      "id": "instruments",
+      "title": "Museum of Medicine and Health — digital selection",
+      "level": "Collection",
+      "lenses": [
+        "Image",
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Body",
+      "date": "300 years of equipment",
+      "description": "A related University museum, based at Stopford Building, supplies a digital selection of historical instruments and models.",
+      "question": "How do tools mediate between scientific ideas and the bodies of patients?",
+      "catalogue": "https://www.digitalexhibitions.manchester.ac.uk/s/instruments-of-change/page/introduction",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/collections/historyofmedicine_mmh",
+      "status": "Digital selection",
+      "locator": "Not a Rylands archive; related university collection"
+    },
+    {
+      "id": "maps",
+      "title": "Mapping Manchester",
+      "level": "Collection",
+      "lenses": [
+        "Image",
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Environment",
+      "date": "Historical maps",
+      "description": "Maps supply spatial context for population, urban infrastructure and the industrial city. They are not themselves proof of disease rates.",
+      "question": "How could we connect a map to evidence of unequal exposure?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/collections/maps",
+      "status": "Digital selection",
+      "locator": ""
+    },
+    {
+      "id": "magic",
+      "title": "Magic, Monsters and Macabre",
+      "level": "Collection",
+      "lenses": [
+        "Image",
+        "Orientation",
+        "Word"
+      ],
+      "topic": "Traditions",
+      "date": "Historical material",
+      "description": "A digital collection offers contextual material for investigating the boundaries of natural and supernatural explanation.",
+      "question": "How did categories of the extraordinary change alongside medical explanation?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/collections/magicmonstersmacabre",
+      "status": "Digital selection",
+      "locator": ""
+    },
+    {
+      "id": "industry",
+      "title": "Economic and Industrial History Collections",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Orientation",
+        "Word"
+      ],
+      "topic": "Work",
+      "date": "Industrial era onwards",
+      "description": "Textile firms, labour and business archives provide context for work, exposures and organisational decisions.",
+      "question": "How might production records be compared with occupational health evidence?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/economic-and-industrial-history/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "social",
+      "title": "Social and Political History Collections",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Population",
+      "date": "16th–20th centuries",
+      "description": "Reform, social movements and political records help locate health questions within wider struggles over living conditions.",
+      "question": "How does a private experience become a public issue?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/social-and-political-history/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "visual",
+      "title": "Visual Collections",
+      "level": "Collection",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Body",
+      "date": "Ancient–modern",
+      "description": "Illustrated scientific books, diagrams, photography and manuscripts connect visual culture and medicine.",
+      "question": "How do different visual techniques shape the authority of an image?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/visual-collections/",
+      "catalogueType": "Subject guide / catalogue entry point",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": ""
+    },
+    {
+      "id": "representation",
+      "title": "Seeing and representation",
+      "level": "Concept",
+      "lenses": [
+        "Image",
+        "Orientation"
+      ],
+      "topic": "Body",
+      "date": "Cross-period",
+      "description": "An interpretive research theme. The linked records are evidence to investigate, not proof of a predetermined historical narrative.",
+      "question": "What is the relationship between a body and its depiction?",
+      "children": [
+        "vesalius",
+        "spratt",
+        "isherwood",
+        "endoscope",
+        "visual"
+      ],
+      "catalogue": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": ""
+    },
+    {
+      "id": "classification",
+      "title": "Classification and variation",
+      "level": "Concept",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Evolution",
+      "date": "Cross-period",
+      "description": "An interpretive research theme. The linked records are evidence to investigate, not proof of a predetermined historical narrative.",
+      "question": "What stays the same when a living thing is described, named and compared?",
+      "children": [
+        "natural",
+        "linnaeus",
+        "darwin",
+        "hickson",
+        "marshall",
+        "museum"
+      ],
+      "catalogue": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": ""
+    },
+    {
+      "id": "translation",
+      "title": "Translation and transmission",
+      "level": "Concept",
+      "lenses": [
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Traditions",
+      "date": "Cross-period",
+      "description": "An interpretive research theme. The linked records are evidence to investigate, not proof of a predetermined historical narrative.",
+      "question": "How does meaning survive or change as knowledge moves across languages?",
+      "children": [
+        "galen",
+        "arabic",
+        "hebrew",
+        "persian",
+        "greek",
+        "bullock",
+        "body-soul"
+      ],
+      "catalogue": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": ""
+    },
+    {
+      "id": "scale",
+      "title": "Life across scales",
+      "level": "Concept",
+      "lenses": [
+        "Orientation",
+        "Image"
+      ],
+      "topic": "Microscopy",
+      "date": "Cross-period",
+      "description": "An interpretive research theme. The linked records are evidence to investigate, not proof of a predetermined historical narrative.",
+      "question": "How do instruments connect the visible organism to invisible processes?",
+      "children": [
+        "baker",
+        "pathology",
+        "dalton",
+        "stirland",
+        "elliot"
+      ],
+      "catalogue": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": ""
+    },
+    {
+      "id": "environment",
+      "title": "Organism and environment",
+      "level": "Concept",
+      "lenses": [
+        "Orientation",
+        "Action",
+        "Image"
+      ],
+      "topic": "Environment",
+      "date": "Cross-period",
+      "description": "An interpretive research theme. The linked records are evidence to investigate, not proof of a predetermined historical narrative.",
+      "question": "How do living processes interact with chemical, social and material surroundings?",
+      "children": [
+        "frankland",
+        "dawkins",
+        "maps",
+        "wardlaw",
+        "industry",
+        "moh"
+      ],
+      "catalogue": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": ""
+    },
+    {
+      "id": "collective",
+      "title": "Health as collective action",
+      "level": "Concept",
+      "lenses": [
+        "Action",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Population",
+      "date": "Cross-period",
+      "description": "An interpretive research theme. The linked records are evidence to investigate, not proof of a predetermined historical narrative.",
+      "question": "How do individual observations become coordinated public health practice?",
+      "children": [
+        "mmc",
+        "mms",
+        "moh",
+        "stirland",
+        "paediatric",
+        "social"
+      ],
+      "catalogue": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": ""
+    },
+    {
+      "id": "work",
+      "title": "Work, exposure and adaptation",
+      "level": "Concept",
+      "lenses": [
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Work",
+      "date": "Cross-period",
+      "description": "An interpretive research theme. The linked records are evidence to investigate, not proof of a predetermined historical narrative.",
+      "question": "How do organisations respond when the conditions of work constrain health?",
+      "children": [
+        "hird",
+        "factory",
+        "industry",
+        "moh",
+        "frankland"
+      ],
+      "catalogue": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": ""
+    },
+    {
+      "id": "autonomy",
+      "title": "Reproduction, autonomy and authority",
+      "level": "Concept",
+      "lenses": [
+        "Action",
+        "Word",
+        "Image"
+      ],
+      "topic": "Reproduction",
+      "date": "Cross-period",
+      "description": "An interpretive research theme. The linked records are evidence to investigate, not proof of a predetermined historical narrative.",
+      "question": "Who controls knowledge about reproductive bodies, and with what effects?",
+      "children": [
+        "spratt",
+        "stopes",
+        "obgyn",
+        "medicalprint"
+      ],
+      "catalogue": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": ""
+    },
+    {
+      "id": "mind",
+      "title": "Mind, body and consciousness",
+      "level": "Concept",
+      "lenses": [
+        "Orientation",
+        "Word",
+        "Image"
+      ],
+      "topic": "Mind",
+      "date": "Cross-period",
+      "description": "An interpretive research theme. The linked records are evidence to investigate, not proof of a predetermined historical narrative.",
+      "question": "What is the relation between biological organisation and lived experience?",
+      "children": [
+        "body-soul",
+        "elliot",
+        "campion",
+        "jefferson",
+        "galen"
+      ],
+      "catalogue": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": ""
+    },
+    {
+      "id": "participation",
+      "title": "Disability, communication and participation",
+      "level": "Concept",
+      "lenses": [
+        "Action",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Disability",
+      "date": "Cross-period",
+      "description": "An interpretive research theme. The linked records are evidence to investigate, not proof of a predetermined historical narrative.",
+      "question": "When is a difficulty located in a body, and when in the organisation of society?",
+      "children": [
+        "deaf",
+        "henshaws",
+        "social",
+        "platt"
+      ],
+      "catalogue": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": ""
+    },
+    {
+      "id": "plants",
+      "title": "Plants, healing and empire",
+      "level": "Concept",
+      "lenses": [
+        "Image",
+        "Word",
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Plants",
+      "date": "Cross-period",
+      "description": "An interpretive research theme. The linked records are evidence to investigate, not proof of a predetermined historical narrative.",
+      "question": "How do plant forms become medicines, commodities and objects of expertise?",
+      "children": [
+        "herbal",
+        "fuchs",
+        "thornton",
+        "wardlaw",
+        "botanical",
+        "pharma"
+      ],
+      "catalogue": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": ""
+    },
+    {
+      "id": "matter",
+      "title": "Matter, measurement and life",
+      "level": "Concept",
+      "lenses": [
+        "Orientation",
+        "Word",
+        "Action"
+      ],
+      "topic": "Matter",
+      "date": "Cross-period",
+      "description": "An interpretive research theme. The linked records are evidence to investigate, not proof of a predetermined historical narrative.",
+      "question": "How does knowledge of material composition enter explanations of life?",
+      "children": [
+        "dalton",
+        "partington",
+        "roscoe",
+        "frankland",
+        "baker"
+      ],
+      "catalogue": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": ""
+    },
+    {
+      "id": "health",
+      "title": "What is health?",
+      "level": "Question",
+      "lenses": [
+        "Orientation",
+        "Action",
+        "Word",
+        "Image"
+      ],
+      "topic": "Population",
+      "date": "Cross-period",
+      "description": "An open question for moving between different kinds of evidence. Return to specific documents to test and revise your interpretation.",
+      "question": "Is health a property of an individual, a capacity to adapt, or a relation with a community?",
+      "children": [
+        "collective",
+        "work",
+        "environment",
+        "participation",
+        "mind"
+      ],
+      "catalogue": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": ""
+    },
+    {
+      "id": "life",
+      "title": "What is life?",
+      "level": "Question",
+      "lenses": [
+        "Orientation",
+        "Image",
+        "Word"
+      ],
+      "topic": "Evolution",
+      "date": "Cross-period",
+      "description": "An open question for moving between different kinds of evidence. Return to specific documents to test and revise your interpretation.",
+      "question": "How do structure, development, environment and historical change contribute to an understanding of living things?",
+      "children": [
+        "classification",
+        "scale",
+        "plants",
+        "matter",
+        "mind"
+      ],
+      "catalogue": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": ""
+    },
+    {
+      "id": "evidence",
+      "title": "What counts as evidence?",
+      "level": "Question",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Body",
+      "date": "Cross-period",
+      "description": "An open question for moving between different kinds of evidence. Return to specific documents to test and revise your interpretation.",
+      "question": "What changes when an observation becomes a claim, a theory or a practical decision?",
+      "children": [
+        "representation",
+        "translation",
+        "scale",
+        "collective",
+        "autonomy"
+      ],
+      "catalogue": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": ""
+    },
+    {
+      "id": "knowledge",
+      "title": "Who gets to define knowledge?",
+      "level": "Question",
+      "lenses": [
+        "Word",
+        "Action",
+        "Orientation",
+        "Image"
+      ],
+      "topic": "Traditions",
+      "date": "Cross-period",
+      "description": "An open question for moving between different kinds of evidence. Return to specific documents to test and revise your interpretation.",
+      "question": "How are access, authority, institutions and power implicated in the making of reliable knowledge?",
+      "children": [
+        "translation",
+        "autonomy",
+        "participation",
+        "work",
+        "plants"
+      ],
+      "catalogue": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": ""
+    },
+    {
+      "id": "copernicus",
+      "title": "Copernicus — De revolutionibus orbium coelestium",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Cosmos",
+      "date": "1543",
+      "description": "A first-edition copy with early annotations, mathematical calculations, diagrams and tables. The reader's marks provide evidence of how new astronomical claims were studied.",
+      "question": "How does a reader turn a changed cosmic framework into calculations and questions?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/PR-SPCC-SC-13364-C",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/PR-SPCC-SC-13364-C",
+      "status": "Item",
+      "locator": "SC13364C",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "haggadah",
+      "title": "Rylands Leipnik Haggadah",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Notation",
+      "date": "18th century",
+      "description": "Illustrations and commentaries in the manuscript connect number, biblical narrative, ritual and communal memory.",
+      "question": "How can a visual or verbal mnemonic coordinate shared learning across generations?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/MS-HEBREW-00039/35",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MS-HEBREW-00039/35",
+      "status": "Item",
+      "locator": "Hebrew MS 39",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "alchemy",
+      "title": "Sammlung Alchymistischer Schriften — alchemical manuscript",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Transformation",
+      "date": "18th century",
+      "description": "The manuscript brings bodies, planets, substances, coded words and operations into the same visual field. The crowned figure on f.7r is one of many symbolic configurations.",
+      "question": "What would a reader have to know to interpret a bodily figure as a map of material transformation?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/MS-GERMAN-00003/19",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MS-GERMAN-00003/19",
+      "status": "Item",
+      "locator": "German MS 3",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "alchemy-lab",
+      "title": "Alchemical garden and labyrinth",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Transformation",
+      "date": "18th century",
+      "description": "Flasks, a garden, an inscription and a labyrinth connect procedures with the acquisition of hidden knowledge.",
+      "question": "Is the labyrinth a representation of matter, a learning journey, or both?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/MS-GERMAN-00003/17",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MS-GERMAN-00003/17",
+      "status": "Item",
+      "locator": "German MS 3, f.6r (viewer image 17)",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "alchemy-hand",
+      "title": "Hand of the Philosophers",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Transformation",
+      "date": "18th century",
+      "description": "A symbolic hand associates fingers and palm with alchemical signs. It offers a memorable bodily arrangement of knowledge.",
+      "question": "Compare a symbolic hand with an anatomical plate: what kind of knowledge does each encode?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/MS-GERMAN-00003/27",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MS-GERMAN-00003/27",
+      "status": "Item",
+      "locator": "German MS 3, f.11r (viewer image 27)",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "alchemy-fire",
+      "title": "Rubedo — alchemical transformation",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Transformation",
+      "date": "18th century",
+      "description": "The catalogue interprets the scene in relation to the final red stage of the alchemical work.",
+      "question": "How does an image represent a process which cannot be seen all at once?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/MS-GERMAN-00003/142",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MS-GERMAN-00003/142",
+      "status": "Item",
+      "locator": "German MS 3, viewer image 142",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "alchemy-latin",
+      "title": "Alchemical miscellany",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Transformation",
+      "date": "Historical manuscript",
+      "description": "An additional manuscript provides a comparison with the German alchemical tradition, without assuming a shared interpretation of every symbol.",
+      "question": "What changes when practices are compiled, copied and circulated?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/MS-LATIN-00065",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MS-LATIN-00065",
+      "status": "Item",
+      "locator": "Latin MS 65",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "proliano",
+      "title": "Christianus Prolianus — Astronomia",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Cosmos",
+      "date": "c.1470–1480",
+      "description": "Astronomical diagrams and manuscript decoration coexist in this Renaissance work. Read geometrical ordering alongside the visual rhetoric of the book.",
+      "question": "Where does calculation end and cultural orientation begin?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/MS-LATIN-00053/1",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MS-LATIN-00053/1",
+      "status": "Item",
+      "locator": "Latin MS 53",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "qazvini",
+      "title": "Qazvini — Wonders of Creation, illustrated cosmography",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Cosmos",
+      "date": "Probably 15th century",
+      "description": "Hundreds of illustrations in a Persian translation of an Arabic cosmography bring varied beings into an ordered cosmos.",
+      "question": "How do wonder and classification reinforce or challenge one another?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/MS-PERSIAN-00037/",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MS-PERSIAN-00037/",
+      "status": "Item",
+      "locator": "Persian MS 37",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "qazvini2",
+      "title": "Wonders of Creation — another manuscript tradition",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Cosmos",
+      "date": "1632",
+      "description": "A second copy enables comparison of visual conventions across manuscripts. Look at several pages rather than assuming identical images.",
+      "question": "How does copying become an act of interpretation?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/MS-PERSIAN-00003/144",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MS-PERSIAN-00003/144",
+      "status": "Item",
+      "locator": "Persian MS 3",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "syriac44",
+      "title": "Astrology and divination; Cream of the Sciences",
+      "level": "Object",
+      "lenses": [
+        "Word",
+        "Orientation",
+        "Image"
+      ],
+      "topic": "Cosmos",
+      "date": "Historical manuscript",
+      "description": "The composite volume includes forecasts, zodiac material and Bar Hebraeus on natural philosophy. Its internal arrangement is itself evidence of intellectual proximity.",
+      "question": "What did the compiler regard as neighbouring kinds of knowledge?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/MS-SYRIAC-00044",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MS-SYRIAC-00044",
+      "status": "Item",
+      "locator": "Syriac MS 44",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "beatus",
+      "title": "The Rylands Beatus",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Cosmos",
+      "date": "Medieval",
+      "description": "Apocalyptic commentary and vivid images bring animals, human beings and sacred history together. The visual world is not reducible to naturalistic observation.",
+      "question": "How can an animal function as an observed creature and a theological sign?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/MS-LATIN-00008/10",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MS-LATIN-00008/10",
+      "status": "Item",
+      "locator": "Latin MS 8",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "urin",
+      "title": "On Urines — Middle English medical commentary",
+      "level": "Object",
+      "lenses": [
+        "Word",
+        "Image",
+        "Action"
+      ],
+      "topic": "Body",
+      "date": "16th century",
+      "description": "The commentary makes colour an aid to historical diagnosis and repeatedly invokes textual authorities. It is evidence of past practice, not clinical guidance.",
+      "question": "How are sensory distinctions transformed into rules of judgement?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/MS-ENGLISH-01310/3",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MS-ENGLISH-01310/3",
+      "status": "Item",
+      "locator": "English MS 1310",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "elephant",
+      "title": "Filnamah — Book of Elephants miscellany",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Action"
+      ],
+      "topic": "Evolution",
+      "date": "Undated",
+      "description": "An illustrated compilation includes questions and answers about elephant-keeping, combining animals, practical expertise and inherited accounts.",
+      "question": "What is the relation between learning about an animal and learning to care for it?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/MS-PERSIAN-00882/5",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MS-PERSIAN-00882/5",
+      "status": "Item",
+      "locator": "Persian MS 882",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "biblefig",
+      "title": "Bible Historiée",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Traditions",
+      "date": "Medieval",
+      "description": "An illustrated biblical manuscript invites readers to compare narrative and visual sequence.",
+      "question": "How do images establish connections between episodes that words present in sequence?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/MS-FRENCH-00005/",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MS-FRENCH-00005/",
+      "status": "Item",
+      "locator": "French MS 5",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "antiphoner",
+      "title": "Antiphoner — visual notation and collective singing",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Action"
+      ],
+      "topic": "Notation",
+      "date": "Historical manuscript",
+      "description": "A liturgical music manuscript provides a bridge from written notation to embodied collective performance.",
+      "question": "What must a community learn in order to turn marks on a page into coordinated action?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/MS-LATIN-00074",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MS-LATIN-00074",
+      "status": "Item",
+      "locator": "Latin MS 74",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "jevonsphoto",
+      "title": "Jevons — photographic album commenced 1857",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Orientation",
+        "Word"
+      ],
+      "topic": "Observation",
+      "date": "1857 onwards",
+      "description": "Photographs collected in Australia by a future economist and logician invite comparison of framing, observation and the formation of a series.",
+      "question": "Does arranging photographs change the questions one can ask about a place?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/AR-JA-00033-00001-00001/77",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/AR-JA-00033-00001-00001/77",
+      "status": "Item",
+      "locator": "Jevons archive, album AR-JA-00033-00001-00001",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "jevonsalbum",
+      "title": "Jevons — photographic album 1853–8",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Observation",
+      "date": "1853–1858",
+      "description": "Photographs of colleagues and places can be read as evidence of scientific and social networks, as well as images.",
+      "question": "What relationships can be reconstructed from an album, and which cannot?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/AR-JA-00033-00001-00002/75",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/AR-JA-00033-00001-00002/75",
+      "status": "Item",
+      "locator": "AR-JA-00033-00001-00002",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "citymap",
+      "title": "Geographia plan of Manchester",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Environment",
+      "date": "Early 20th century",
+      "description": "The map makes a city traversable by abstracting its complex material environment into selected symbols.",
+      "question": "What would need to be added to make a map useful for studying health inequality?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/PR-C-00017-00070-MANCHESTER-00028",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/PR-C-00017-00070-MANCHESTER-00028",
+      "status": "Item",
+      "locator": "Map Collection, PR-C-00017-00070-MANCHESTER-00028",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "letterham",
+      "title": "Mary Hamilton Papers — student-transliterated letter",
+      "level": "Object",
+      "lenses": [
+        "Word",
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Learning",
+      "date": "1810 letter; 2013 transcription",
+      "description": "The record credits undergraduate transliteration work. A historical letter and its scholarly digital mediation become evidence of how knowledge is produced through learning.",
+      "question": "How does transcription alter the attention of a learner and make an archive usable by others?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/AR-HAM-00001-00004-00002-00032",
+      "catalogueType": "Digitised item metadata and viewer",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/AR-HAM-00001-00004-00002-00032",
+      "status": "Item",
+      "locator": "AR-HAM-00001-00004-00002-00032",
+      "provenance": "Rylands / University Library digitised item"
+    },
+    {
+      "id": "syriac",
+      "title": "Syriac Manuscripts digital selection",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Orientation",
+        "Image"
+      ],
+      "topic": "Traditions",
+      "date": "Historical manuscripts",
+      "description": "A manuscript tradition links theology, sciences and literary transmission; use the published catalogue alongside digitised items.",
+      "question": "How do textual traditions organise knowledge differently?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/search/published-catalogues/",
+      "catalogueType": "Official discovery guide",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/collections/syriac",
+      "status": "Digital selection",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "pali",
+      "title": "Pali Manuscripts",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Traditions",
+      "date": "Historical manuscripts",
+      "description": "Palm-leaf manuscripts preserve Buddhist teachings and practical knowledge. Their material form matters for writing, memory and circulation.",
+      "question": "What kinds of learning depend on the medium of inscription?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/search/published-catalogues/",
+      "catalogueType": "Official discovery guide",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/collections/pali",
+      "status": "Digital selection",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "photography",
+      "title": "Early Photography",
+      "level": "Collection",
+      "lenses": [
+        "Image",
+        "Orientation",
+        "Word"
+      ],
+      "topic": "Observation",
+      "date": "19th–20th centuries",
+      "description": "Albums and photographic books include Fox Talbot, Fenton and the West Riding Asylum album. Photographs can be instruments of description and social classification.",
+      "question": "Does mechanical recording make an image objective?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/visual-collections/",
+      "catalogueType": "Official discovery guide",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/collections/earlyphotography",
+      "status": "Digital selection",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "textimage",
+      "title": "Text and Image digital collection",
+      "level": "Collection",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Notation",
+      "date": "Historical books and manuscripts",
+      "description": "A digital selection presents works in which written and pictorial communication interact.",
+      "question": "What becomes easier to learn when two representational systems work together?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-the-book/",
+      "catalogueType": "Official discovery guide",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/collections/papyrustoprint_textandimage",
+      "status": "Digital selection",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "bibleart",
+      "title": "Bible illustrations digital collection",
+      "level": "Collection",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Traditions",
+      "date": "Historical print",
+      "description": "Illustrated Bibles and prints document artists' interpretation of texts, including the Macklin Bible publishing project.",
+      "question": "How does visual interpretation become a shared cultural vocabulary?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/visual-collections/",
+      "catalogueType": "Official discovery guide",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/collections/bibleillustrations",
+      "status": "Digital selection",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "bookhistory",
+      "title": "History of the Book Collections",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Image",
+        "Action"
+      ],
+      "topic": "Learning",
+      "date": "Across millennia",
+      "description": "Book production, reading, collections and library history reveal the infrastructure of intellectual transmission.",
+      "question": "Can the design of a book or library change the nature of thinking?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-the-book/",
+      "catalogueType": "Official discovery guide",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "latin",
+      "title": "Latin Manuscripts",
+      "level": "Collection",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Traditions",
+      "date": "Medieval and later",
+      "description": "The manuscript collection includes astronomy, religious and medical works, enabling cross-disciplinary comparison.",
+      "question": "What do manuscript compilations say about the boundaries of disciplines?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?keyword=latin+manuscripts",
+      "catalogueType": "Official discovery guide",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "franc",
+      "title": "Western European Manuscript Collections",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Image",
+        "Orientation"
+      ],
+      "topic": "Traditions",
+      "date": "Medieval and later",
+      "description": "Illuminated manuscripts and codices open a route into the material history of teaching, reading and visual interpretation.",
+      "question": "How do layout and marginalia guide attention?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/",
+      "catalogueType": "Official discovery guide",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "mathematics",
+      "title": "Mathematical Printed Works",
+      "level": "Collection",
+      "lenses": [
+        "Orientation",
+        "Word",
+        "Image"
+      ],
+      "topic": "Notation",
+      "date": "Early modern onwards",
+      "description": "The science guide identifies early editions of classical mathematics and later works including Newton, Galileo and Descartes.",
+      "question": "What does a diagram allow a proof to express that prose alone does not?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-science-technology/",
+      "catalogueType": "Official discovery guide",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "computing",
+      "title": "History of Computing Collection",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Learning",
+      "date": "1940s onwards",
+      "description": "Manuals, engineering archives and trade literature trace the transformation of calculations into programmable procedures.",
+      "question": "How does a machine reshape the knowledge required to operate it?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-science-technology/",
+      "catalogueType": "Official discovery guide",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "turing",
+      "title": "Alan Turing Collections",
+      "level": "Collection",
+      "lenses": [
+        "Orientation",
+        "Image",
+        "Word"
+      ],
+      "topic": "Transformation",
+      "date": "20th century",
+      "description": "The catalogue includes notes and drafts on computing and plant morphogenesis, alongside correspondence and publications.",
+      "question": "Can the emergence of biological pattern help us think about emergence in learning, without conflating the processes?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876725901631",
+      "catalogueType": "Named collection / finding aid",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "alexander",
+      "title": "Samuel Alexander Papers",
+      "level": "Collection",
+      "lenses": [
+        "Orientation",
+        "Word"
+      ],
+      "topic": "Mind",
+      "date": "Late 19th–20th century",
+      "description": "Alexander engaged with psychology, biology and evolutionary thought in his philosophy. The archive is a concrete Manchester anchor for questions about emergence and mind.",
+      "question": "What is gained by treating mind as something emerging within nature?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876604901631",
+      "catalogueType": "Named collection / finding aid",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "adamson",
+      "title": "Robert Adamson Papers",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Learning",
+      "date": "19th century",
+      "description": "Student philosophy notes and lecture material preserve traces of both studying and teaching philosophy.",
+      "question": "How does a learner's notebook differ from the finished intellectual system?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876605901631",
+      "catalogueType": "Named collection / finding aid",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "lukas",
+      "title": "Jan Łukasiewicz Papers",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Notation",
+      "date": "20th century",
+      "description": "The named archive offers a route into the history of logic and formal reasoning.",
+      "question": "What does formal notation reveal about the constraints of reasoning?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876595601631",
+      "catalogueType": "Named collection / finding aid",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "jevons",
+      "title": "Jevons Family Papers",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Orientation",
+        "Image"
+      ],
+      "topic": "Observation",
+      "date": "19th century",
+      "description": "Jevons's archives span multiple intellectual interests including logic, economics and photographic activity.",
+      "question": "How does reasoning move between observations, classification and inference?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876604601631",
+      "catalogueType": "Named collection / finding aid",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "kay",
+      "title": "James Kay-Shuttleworth Papers",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Learning",
+      "date": "1802–1960 archive span",
+      "description": "Correspondence and reform publications connect public health, poverty and the organisation of public education.",
+      "question": "How do educational institutions emerge as responses to social and bodily conditions?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876614201631",
+      "catalogueType": "Named collection / finding aid",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "ancoats",
+      "title": "Ancoats Social Survey Archive",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Word",
+        "Image"
+      ],
+      "topic": "Environment",
+      "date": "1937–1938",
+      "description": "Hundreds of questionnaires document housing, work, diet and residents' views during urban clearance. Cataloguing status should be checked.",
+      "question": "How might residents' descriptions change an official model of their health and living conditions?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876706901631",
+      "catalogueType": "Named collection / finding aid",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "gluckman",
+      "title": "Max Gluckman Papers",
+      "level": "Collection",
+      "lenses": [
+        "Orientation",
+        "Word",
+        "Action"
+      ],
+      "topic": "Learning",
+      "date": "20th century",
+      "description": "Manchester anthropology offers a route into social relationships, conflict and situated inquiry.",
+      "question": "What changes when the observer participates in the situation being studied?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876709201631",
+      "catalogueType": "Named collection / finding aid",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "university",
+      "title": "University of Manchester Archives",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Learning",
+      "date": "19th century onwards",
+      "description": "Records of a civic university enable inquiry into the changing institutional arrangements of research and education.",
+      "question": "How do the constraints of an institution shape the possible journeys of its students?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/university-archive-academics-papers/",
+      "catalogueType": "Official discovery guide",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "rylandsarchive",
+      "title": "John Rylands Library Archive",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Learning",
+      "date": "19th century onwards",
+      "description": "The library's own archive opens questions about collecting, classification and the formation of a research environment.",
+      "question": "What was made intellectually adjacent by decisions about collecting and access?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/history-of-the-book/",
+      "catalogueType": "Official discovery guide",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "settlement",
+      "title": "Manchester University Settlement Archive",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Learning",
+      "date": "20th century",
+      "description": "The Ancoats catalogue identifies this related archive as a route to the institutional context of the survey.",
+      "question": "How does learning through social engagement differ from learning through textbooks?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876706901631",
+      "catalogueType": "Official discovery guide",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "ham",
+      "title": "Mary Hamilton Papers",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Learning",
+      "date": "18th–19th centuries",
+      "description": "A digital humanities project on correspondence and diaries makes visible the collaborative construction of historical knowledge.",
+      "question": "How do letters reveal an intellectual life distributed across relationships?",
+      "catalogue": "https://subjects.library.manchester.ac.uk/digitalhumanities/examples",
+      "catalogueType": "Official discovery guide",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "fielden",
+      "title": "Fielden Brothers Papers",
+      "level": "Collection",
+      "lenses": [
+        "Action",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Work",
+      "date": "19th century",
+      "description": "Factory reform and political activity provide a route into industrial labour, education and social reform.",
+      "question": "How does experience at work become politically actionable evidence?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/social-and-political-history/",
+      "catalogueType": "Official discovery guide",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "masonic",
+      "title": "Manchester Masonic Research Collection",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Orientation",
+        "Image"
+      ],
+      "topic": "Traditions",
+      "date": "Historical collection",
+      "description": "The A–Z index names this collection. Treat it as a discovery route; examine the finding aid before making claims about specific symbolic materials.",
+      "question": "What is the relation between initiation, symbolic representation and institutional belonging?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/",
+      "catalogueType": "Official discovery guide",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Rylands / University Library collection or guide"
+    },
+    {
+      "id": "healthmuseum",
+      "title": "Museum of Medicine and Health — object photographs",
+      "level": "Collection",
+      "lenses": [
+        "Image",
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Body",
+      "date": "Historical objects",
+      "description": "Related university museum, not a Rylands holding: a curated set of medical artefacts illustrates instrument-mediated practice.",
+      "question": "What does learning from an instrument require beyond reading its description?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/collections/historyofmedicine_mmh",
+      "catalogueType": "Related museum record",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/collections/historyofmedicine_mmh",
+      "status": "Related digital collection",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Related university museum, not Rylands"
+    },
+    {
+      "id": "sphygmo",
+      "title": "Sphygmograph — recording pulse",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Observation",
+      "date": "Historical instrument",
+      "description": "Related University Museum of Medicine and Health object. Compare physiological traces and the collective investigation mentioned in the record.",
+      "question": "When does a trace of a bodily process become clinical evidence?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/MH-02004-00345",
+      "catalogueType": "Related museum record",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MH-02004-00345",
+      "status": "Related digital collection",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Related university museum, not Rylands"
+    },
+    {
+      "id": "drugjar",
+      "title": "Delftware drug jar",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Action"
+      ],
+      "topic": "Plants",
+      "date": "Historical object",
+      "description": "Related museum object, not a Rylands holding. Material storage and labelling are part of pharmaceutical knowledge.",
+      "question": "How does an inscription on a container connect a substance to a practice?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/MH-02002-00006",
+      "catalogueType": "Related museum record",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MH-02002-00006",
+      "status": "Related digital collection",
+      "locator": "See original catalogue for reference and location",
+      "provenance": "Related university museum, not Rylands"
+    },
+    {
+      "id": "warburg",
+      "title": "Aby Warburg — the good neighbour and Mnemosyne",
+      "level": "Concept",
+      "lenses": [
+        "Image",
+        "Orientation"
+      ],
+      "topic": "Learning",
+      "date": "1920s",
+      "description": "The arrangement of materials can expose relations that a disciplinary index conceals. The atlas uses juxtaposition, not a single chronological progression.",
+      "question": "What becomes possible if two unlike images are made neighbours?",
+      "catalogue": "https://warburg.sas.ac.uk/library-collections/warburg-institute-archive/archive-collections/verknupfungszwang/mnemosyne-atlas",
+      "catalogueType": "External reading / bibliography (not Rylands holding)",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "External intellectual provenance; holding not asserted",
+      "provenance": "External intellectual source"
+    },
+    {
+      "id": "panofsky",
+      "title": "Erwin Panofsky — levels of interpretation",
+      "level": "Concept",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Learning",
+      "date": "1939",
+      "description": "Distinguish description of motifs, recognition of conventional themes, and interpretation of cultural meaning; each needs historical checks. These are not identical to our four atlas levels.",
+      "question": "How does the evidence required change when we move from describing to interpreting?",
+      "catalogue": "https://doi.org/10.1086/707699",
+      "catalogueType": "External reading / bibliography (not Rylands holding)",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "External intellectual provenance; holding not asserted",
+      "provenance": "External intellectual source"
+    },
+    {
+      "id": "cassirer",
+      "title": "Ernst Cassirer — symbolic forms",
+      "level": "Concept",
+      "lenses": [
+        "Word",
+        "Image",
+        "Orientation"
+      ],
+      "topic": "Learning",
+      "date": "1923–1929",
+      "description": "Language, myth and science can be understood as different ways of articulating experience. The atlas uses this as a comparative lens, not a ranking of cultures.",
+      "question": "How does the symbolic form of a representation shape what can be thought?",
+      "catalogue": "https://plato.stanford.edu/entries/cassirer/",
+      "catalogueType": "External reading / bibliography (not Rylands holding)",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "External intellectual provenance; holding not asserted",
+      "provenance": "External intellectual source"
+    },
+    {
+      "id": "gombrich",
+      "title": "E. H. Gombrich — schema and correction",
+      "level": "Concept",
+      "lenses": [
+        "Image",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Observation",
+      "date": "1960",
+      "description": "Making and checking representations involves inherited conventions and their revision. Compare an image with what it is intended to depict.",
+      "question": "When does a mismatch lead to a changed visual schema?",
+      "catalogue": "https://press.princeton.edu/books/paperback/9780691070001/art-and-illusion",
+      "catalogueType": "External reading / bibliography (not Rylands holding)",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "External intellectual provenance; holding not asserted",
+      "provenance": "External intellectual source"
+    },
+    {
+      "id": "dewey",
+      "title": "John Dewey — inquiry and experience",
+      "level": "Concept",
+      "lenses": [
+        "Action",
+        "Orientation",
+        "Word"
+      ],
+      "topic": "Learning",
+      "date": "1916",
+      "description": "Inquiry arises from problems in activity and is carried forward by reflective testing. The atlas invites experience, conjecture and renewed encounters.",
+      "question": "What changes in the situation, not just in the answer?",
+      "catalogue": "https://www.gutenberg.org/files/852/852-h/852-h.htm",
+      "catalogueType": "External reading / bibliography (not Rylands holding)",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "External intellectual provenance; holding not asserted",
+      "provenance": "External intellectual source"
+    },
+    {
+      "id": "bateson",
+      "title": "Gregory Bateson — levels of learning",
+      "level": "Concept",
+      "lenses": [
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Learning",
+      "date": "1972",
+      "description": "Distinguish changes in response within a context from changes in the way contexts are recognised. Do not equate a click to Learning II.",
+      "question": "When do we change how we learn rather than what we know?",
+      "catalogue": "https://search.worldcat.org/search?q=Gregory+Bateson+Steps+to+an+Ecology+of+Mind",
+      "catalogueType": "External reading / bibliography (not Rylands holding)",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "External intellectual provenance; holding not asserted",
+      "provenance": "External intellectual source"
+    },
+    {
+      "id": "ashby",
+      "title": "W. Ross Ashby — variety and regulation",
+      "level": "Concept",
+      "lenses": [
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Learning",
+      "date": "1956",
+      "description": "A regulator needs sufficient response variety relative to disturbances. The analogy here concerns the range of research moves available, not a measurement of the brain.",
+      "question": "Does a library increase or constrain the variety of available responses?",
+      "catalogue": "https://www.rossashby.info/",
+      "catalogueType": "External reading / bibliography (not Rylands holding)",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "External intellectual provenance; holding not asserted",
+      "provenance": "External intellectual source"
+    },
+    {
+      "id": "vygotsky",
+      "title": "Lev Vygotsky — mediation and social learning",
+      "level": "Concept",
+      "lenses": [
+        "Word",
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Learning",
+      "date": "1930s",
+      "description": "Signs and social relationships mediate activity. A shared atlas can become an object around which learners negotiate meaning.",
+      "question": "What could a learner see with another person that they could not see alone?",
+      "catalogue": "https://search.worldcat.org/search?q=Vygotsky+Mind+in+Society",
+      "catalogueType": "External reading / bibliography (not Rylands holding)",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "External intellectual provenance; holding not asserted",
+      "provenance": "External intellectual source"
+    },
+    {
+      "id": "polanyi",
+      "title": "Michael Polanyi — tacit knowing",
+      "level": "Concept",
+      "lenses": [
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Learning",
+      "date": "1966",
+      "description": "Skilled judgement draws on aspects of experience which are not fully articulated. Compare reading a procedure with using an instrument.",
+      "question": "What does the teacher know how to do but cannot fully put into words?",
+      "catalogue": "https://search.worldcat.org/search?q=Michael+Polanyi+The+Tacit+Dimension",
+      "catalogueType": "External reading / bibliography (not Rylands holding)",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "External intellectual provenance; holding not asserted",
+      "provenance": "External intellectual source"
+    },
+    {
+      "id": "torday",
+      "title": "John Torday — evolutionary physiology",
+      "level": "Concept",
+      "lenses": [
+        "Orientation",
+        "Image"
+      ],
+      "topic": "Transformation",
+      "date": "2015",
+      "description": "Torday proposes cell physiology as a basis for explaining evolution. It offers a biological comparison with changing constraints, not an established theory of human learning.",
+      "question": "How far can biological coordination illuminate intellectual coordination without reductionism?",
+      "catalogue": "https://pubmed.ncbi.nlm.nih.gov/26014922/",
+      "catalogueType": "External reading / bibliography (not Rylands holding)",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "External intellectual provenance; holding not asserted",
+      "provenance": "External intellectual source"
+    },
+    {
+      "id": "kuhn",
+      "title": "Thomas Kuhn — changing paradigms",
+      "level": "Concept",
+      "lenses": [
+        "Orientation",
+        "Word",
+        "Action"
+      ],
+      "topic": "Learning",
+      "date": "1962",
+      "description": "Scientific changes can involve altered problems, standards and exemplars, not merely more facts. Compare cosmography, natural history and modern instruments without depicting all historical change as revolution.",
+      "question": "What changes in what counts as a problem or an adequate answer?",
+      "catalogue": "https://plato.stanford.edu/entries/thomas-kuhn/",
+      "catalogueType": "External reading / bibliography (not Rylands holding)",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "External intellectual provenance; holding not asserted",
+      "provenance": "External intellectual source"
+    },
+    {
+      "id": "peirce",
+      "title": "Charles S. Peirce — abduction and signs",
+      "level": "Concept",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Learning",
+      "date": "Late 19th–early 20th century",
+      "description": "A surprising observation invites a possible explanation, followed by testing. This informs the atlas practice of revisable interpretation.",
+      "question": "What hypothesis could explain a surprising adjacency, and what would refute it?",
+      "catalogue": "https://plato.stanford.edu/entries/peirce/",
+      "catalogueType": "External reading / bibliography (not Rylands holding)",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "External intellectual provenance; holding not asserted",
+      "provenance": "External intellectual source"
+    },
+    {
+      "id": "pask",
+      "title": "Gordon Pask — conversation theory",
+      "level": "Concept",
+      "lenses": [
+        "Word",
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Learning",
+      "date": "1970s",
+      "description": "Conversation can make understandings explicit through explanation and teach-back. An atlas is an opportunity to negotiate meanings, not a replacement for conversation.",
+      "question": "Can another person reconstruct the relationship you propose between two sources?",
+      "catalogue": "https://search.worldcat.org/search?q=Gordon+Pask+Conversation+Theory",
+      "catalogueType": "External reading / bibliography (not Rylands holding)",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "External intellectual provenance; holding not asserted",
+      "provenance": "External intellectual source"
+    },
+    {
+      "id": "luhmann",
+      "title": "Niklas Luhmann — observation and communication",
+      "level": "Concept",
+      "lenses": [
+        "Word",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Learning",
+      "date": "1980s–1990s",
+      "description": "Observation makes distinctions; communication is not reducible to individual thought. The atlas can expose differences between research perspectives.",
+      "question": "What distinction is a researcher making, and what does that distinction leave out?",
+      "catalogue": "https://search.worldcat.org/search?q=Niklas+Luhmann+Social+Systems",
+      "catalogueType": "External reading / bibliography (not Rylands holding)",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "External intellectual provenance; holding not asserted",
+      "provenance": "External intellectual source"
+    },
+    {
+      "id": "wonder",
+      "title": "Wonder, analogy and natural order",
+      "level": "Concept",
+      "lenses": [
+        "Image",
+        "Orientation"
+      ],
+      "topic": "Cosmos",
+      "date": "Cross-period",
+      "description": "Editorial bridge for comparing sources and revising questions. Not an official catalogue category.",
+      "question": "What does a wondrous exception do to a classificatory system?",
+      "catalogue": "",
+      "catalogueType": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "",
+      "provenance": "Editorial research question / concept"
+    },
+    {
+      "id": "symbol",
+      "title": "Symbol, inscription and transformation",
+      "level": "Concept",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Transformation",
+      "date": "Cross-period",
+      "description": "Editorial bridge for comparing sources and revising questions. Not an official catalogue category.",
+      "question": "How do signs encode operations, and how does their meaning depend on a tradition?",
+      "catalogue": "",
+      "catalogueType": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "",
+      "provenance": "Editorial research question / concept"
+    },
+    {
+      "id": "visualproof",
+      "title": "Images as arguments",
+      "level": "Concept",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Notation",
+      "date": "Cross-period",
+      "description": "Editorial bridge for comparing sources and revising questions. Not an official catalogue category.",
+      "question": "What makes a diagram an argument rather than an ornament?",
+      "catalogue": "",
+      "catalogueType": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "",
+      "provenance": "Editorial research question / concept"
+    },
+    {
+      "id": "embodied",
+      "title": "Embodied knowing and notation",
+      "level": "Concept",
+      "lenses": [
+        "Image",
+        "Word",
+        "Action"
+      ],
+      "topic": "Notation",
+      "date": "Cross-period",
+      "description": "Editorial bridge for comparing sources and revising questions. Not an official catalogue category.",
+      "question": "What does the learner have to do to understand a sign?",
+      "catalogue": "",
+      "catalogueType": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "",
+      "provenance": "Editorial research question / concept"
+    },
+    {
+      "id": "learning",
+      "title": "Learning as movement between constraints",
+      "level": "Concept",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Learning",
+      "date": "Cross-period",
+      "description": "Editorial bridge for comparing sources and revising questions. Not an official catalogue category.",
+      "question": "When is movement between perspectives a transformation of understanding?",
+      "catalogue": "",
+      "catalogueType": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "",
+      "provenance": "Editorial research question / concept"
+    },
+    {
+      "id": "feedback",
+      "title": "Feedback, variation and revision",
+      "level": "Concept",
+      "lenses": [
+        "Orientation",
+        "Action",
+        "Image"
+      ],
+      "topic": "Learning",
+      "date": "Cross-period",
+      "description": "Editorial bridge for comparing sources and revising questions. Not an official catalogue category.",
+      "question": "How do we know when an interpretation needs to change?",
+      "catalogue": "",
+      "catalogueType": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "",
+      "provenance": "Editorial research question / concept"
+    },
+    {
+      "id": "sociallearning",
+      "title": "Social organisation of learning",
+      "level": "Concept",
+      "lenses": [
+        "Word",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Learning",
+      "date": "Cross-period",
+      "description": "Editorial bridge for comparing sources and revising questions. Not an official catalogue category.",
+      "question": "How do relationships make intellectual movement possible?",
+      "catalogue": "",
+      "catalogueType": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "",
+      "provenance": "Editorial research question / concept"
+    },
+    {
+      "id": "observer",
+      "title": "Observation of observation",
+      "level": "Concept",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Observation",
+      "date": "Cross-period",
+      "description": "Editorial bridge for comparing sources and revising questions. Not an official catalogue category.",
+      "question": "What distinction has made a phenomenon visible?",
+      "catalogue": "",
+      "catalogueType": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "",
+      "provenance": "Editorial research question / concept"
+    },
+    {
+      "id": "process",
+      "title": "From static forms to temporal processes",
+      "level": "Concept",
+      "lenses": [
+        "Image",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Transformation",
+      "date": "Cross-period",
+      "description": "Editorial bridge for comparing sources and revising questions. Not an official catalogue category.",
+      "question": "What do sequences reveal that a single image cannot?",
+      "catalogue": "",
+      "catalogueType": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "",
+      "provenance": "Editorial research question / concept"
+    },
+    {
+      "id": "design",
+      "title": "Knowledge design as an epistemic intervention",
+      "level": "Concept",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Learning",
+      "date": "Cross-period",
+      "description": "Editorial bridge for comparing sources and revising questions. Not an official catalogue category.",
+      "question": "How do juxtaposition, order, and access change the possible moves of a reader?",
+      "catalogue": "",
+      "catalogueType": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "",
+      "provenance": "Editorial research question / concept"
+    },
+    {
+      "id": "learningq",
+      "title": "How does a question change?",
+      "level": "Question",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Learning",
+      "date": "Cross-period",
+      "description": "Editorial bridge for comparing sources and revising questions. Not an official catalogue category.",
+      "question": "What can we observe about our own movement between concrete evidence and general ideas?",
+      "catalogue": "",
+      "catalogueType": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "",
+      "provenance": "Editorial research question / concept"
+    },
+    {
+      "id": "cosmosq",
+      "title": "How do worlds become intelligible?",
+      "level": "Question",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Cosmos",
+      "date": "Cross-period",
+      "description": "Editorial bridge for comparing sources and revising questions. Not an official catalogue category.",
+      "question": "When do representations of the cosmos become tools for action or explanation?",
+      "catalogue": "",
+      "catalogueType": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "",
+      "provenance": "Editorial research question / concept"
+    },
+    {
+      "id": "llull",
+      "title": "Ramon Llull — Ars magna / Ars generalis ultima",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "1305–1308; later editions",
+      "description": "Llull’s mature Art uses lettered figures and combinations of principles in a theological and logical method of inquiry. It was intended to establish truth, not to generate arbitrary free associations.",
+      "question": "Can combinations generate good questions without guaranteeing good answers?",
+      "catalogue": "https://www.cervantesvirtual.com/obra/ars-magna/",
+      "catalogueType": "External source / bibliographic evidence",
+      "digital": "https://www.cervantesvirtual.com/obra/ars-magna/",
+      "status": "External digitised edition",
+      "locator": "Complutense University copy; Rylands edition unverified",
+      "provenance": "External digitised edition"
+    },
+    {
+      "id": "llull-ascent",
+      "title": "Llull — Liber de ascensu et descensu intellectus",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "1305; 1512 edition",
+      "description": "The ascent and descent of intellect traverses levels of being within Llull’s metaphysical framework. The ladder makes a relation between intellectual and ontological order visible. Our atlas levels instead refer to the specificity of questions and evidence.",
+      "question": "What is gained by moving from a concrete body to a general account of life and then returning?",
+      "catalogue": "https://www.cervantesvirtual.com/portales/portal_arte_contemporaneo/obra/raymundi-lulij-de-noua-logica-de-correllatiuis-necnon-et-de-ascensu-et-descensu-intellectus/",
+      "catalogueType": "External source / bibliographic evidence",
+      "digital": "https://www.cervantesvirtual.com/portales/portal_arte_contemporaneo/obra/raymundi-lulij-de-noua-logica-de-correllatiuis-necnon-et-de-ascensu-et-descensu-intellectus/",
+      "status": "External digitised edition",
+      "locator": "University of Valencia copy; Rylands holding unverified",
+      "provenance": "External digitised edition"
+    },
+    {
+      "id": "pseudo-llull",
+      "title": "Pseudo-Lullian alchemy — Latin MS 65",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "Historical manuscript",
+      "description": "The alchemical tradition circulated texts under Llull’s name; distinguish these attributions from Llull’s authentic Art. This manuscript offers a local route into the reception of the name and the material transmission of alchemical knowledge.",
+      "question": "How does an author’s name acquire authority across different intellectual practices?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/MS-LATIN-00065",
+      "catalogueType": "Original item metadata",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/MS-LATIN-00065",
+      "status": "Item",
+      "locator": "Rylands Latin MS 65; compare catalogue contents",
+      "provenance": "Item"
+    },
+    {
+      "id": "poliphilo",
+      "title": "Hypnerotomachia Poliphili — Aldine edition",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "1499",
+      "description": "The dream narrative, commonly attributed to Francesco Colonna, presents gardens, ruins, inscriptions, architecture and encounters through intertwined typography and woodcuts. Movement is motivated by desire, uncertainty and recognition. The book designs a changing field of attention.",
+      "question": "What happens when a surprising encounter changes what the reader is seeking?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876713801631",
+      "catalogueType": "Rylands collection evidence / research",
+      "digital": "https://idus.us.es/items/f042cea2-4eb7-4934-adab-2093822a16df",
+      "status": "Rylands holding; external scan",
+      "locator": "Rylands Illustrated Books; scan: University of Seville A 336/080; confirm Rylands shelfmark",
+      "provenance": "Rylands holding; external scan"
+    },
+    {
+      "id": "poliphilo-met",
+      "title": "Hypnerotomachia — architectural woodcut",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "1499",
+      "description": "A doorway framed by classical architectural forms and inscriptions makes the act of entering a visible structure. Compare the page with the actual Rylands building, a memory theatre and a digital navigation menu.",
+      "question": "How does a threshold imply possible actions before anyone passes through it?",
+      "catalogue": "https://www.metmuseum.org/art/collection/search/365313",
+      "catalogueType": "External source / bibliographic evidence",
+      "digital": "https://www.metmuseum.org/art/collection/search/365313",
+      "status": "External digitised edition",
+      "locator": "Metropolitan Museum of Art, 23.73.1; not the Rylands copy",
+      "provenance": "External digitised edition"
+    },
+    {
+      "id": "christie",
+      "title": "Christie Collection — Renaissance intellectual networks",
+      "level": "Collection",
+      "lenses": [
+        "Word",
+        "Orientation",
+        "Image"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "Early printed books and manuscripts",
+      "description": "The official description lists 19 Giulio Camillo items and 45 Giordano Bruno items. This provides a substantial local research context for memory, philosophy, rhetoric and knowledge arrangement. The counts do not confirm individual editions.",
+      "question": "What new neighbours arise if the Christie Collection is organised around technologies of thought?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876611601631",
+      "catalogueType": "Rylands collection evidence / research",
+      "digital": "",
+      "status": "Catalogue",
+      "locator": "Rylands Christie Collection; official description",
+      "provenance": "Catalogue"
+    },
+    {
+      "id": "camillo",
+      "title": "Giulio Camillo — L’idea del theatro",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "1550",
+      "description": "Camillo’s theatre uses spatially ordered images and places as a means of organising and recalling knowledge. The printed Idea was published posthumously. Its claims about universal knowledge need to be understood in their Renaissance cosmological setting.",
+      "question": "How does placing an idea somewhere alter what can be recalled with it?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876611601631",
+      "catalogueType": "Rylands collection evidence / research",
+      "digital": "",
+      "status": "Rylands author represented; title unverified",
+      "locator": "Christie Collection author holdings; verify title/edition in Library Search",
+      "provenance": "Rylands author represented; title unverified"
+    },
+    {
+      "id": "camillo-ms",
+      "title": "Camillo — Theatro della sapientia, Christie MS 3",
+      "level": "Object",
+      "lenses": [
+        "Word",
+        "Image",
+        "Orientation"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "16th century",
+      "description": "Manchester research identifies this manuscript as part of the theatre’s manuscript tradition. The thesis compares manuscript versions with the printed Idea and complicates the picture of a single fixed memory theatre.",
+      "question": "What changes in a knowledge system when its design exists in multiple versions?",
+      "catalogue": "https://research.manchester.ac.uk/en/studentTheses/giulio-camillos-theatro-della-sapientia-theatres-of-knowledge-in-/",
+      "catalogueType": "Rylands collection evidence / research",
+      "digital": "",
+      "status": "Rylands manuscript; research attested",
+      "locator": "Christie Manuscript Collection MS 3 (Manchester research thesis); verify current request reference",
+      "provenance": "Rylands manuscript; research attested"
+    },
+    {
+      "id": "camillo-petrarch",
+      "title": "Petrarch — Il Petrarca, with Camillo commentary",
+      "level": "Object",
+      "lenses": [
+        "Word",
+        "Orientation",
+        "Image"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "1556",
+      "description": "The catalogue includes Camillo’s commentary on Petrarch’s verse. This digitised book grounds the history of memory arts in literary interpretation and rhetoric, not just magical diagrams.",
+      "question": "How does a commentary change the next thought available to a reader of a poem?",
+      "catalogue": "https://www.digitalcollections.manchester.ac.uk/view/PR-BULL-00408",
+      "catalogueType": "Original item metadata",
+      "digital": "https://www.digitalcollections.manchester.ac.uk/view/PR-BULL-00408",
+      "status": "Item",
+      "locator": "Rylands Bullock Collection, viewer PR-BULL-00408",
+      "provenance": "Item"
+    },
+    {
+      "id": "bruno",
+      "title": "Giordano Bruno — De umbris idearum",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "1582",
+      "description": "Bruno’s memory art elaborates combinations of images and signs within a distinctive philosophical and mnemonic system. His adaptation of Lullian techniques is not identical to Llull’s original theological aims.",
+      "question": "How do images and signs change the possible associations of memory?",
+      "catalogue": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876611601631",
+      "catalogueType": "Rylands collection evidence / research",
+      "digital": "https://warburg.sas.ac.uk/research-fellowships/research-projects/archived-research-projects/giordano-bruno/giordano-bruno-download-page",
+      "status": "Rylands author represented; external scan",
+      "locator": "Christie Collection author holdings; Warburg digital edition list",
+      "provenance": "Rylands author represented; external scan"
+    },
+    {
+      "id": "fludd",
+      "title": "Robert Fludd — Utriusque cosmi historia",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "1617–1621",
+      "description": "Fludd’s diagrams relate macrocosm and microcosm within a metaphysical and natural-philosophical framework. Compare correspondences with later diagrams of biological organisation without equating their explanatory standards.",
+      "question": "What is the difference between a correspondence and a testable causal model?",
+      "catalogue": "https://wellcomecollection.org/works/hktsqnnk",
+      "catalogueType": "External source / bibliographic evidence",
+      "digital": "https://wellcomecollection.org/works/hktsqnnk",
+      "status": "External digital record",
+      "locator": "Wellcome Collection; Rylands edition unverified",
+      "provenance": "External digital record"
+    },
+    {
+      "id": "kircher",
+      "title": "Athanasius Kircher — Ars magna sciendi",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "1669",
+      "description": "Kircher elaborates a universal combinatorial method using diagrams and arrangements of terms. Its encyclopedic ambition provides a comparison with contemporary knowledge graphs and the need to constrain valid inference.",
+      "question": "Who decides which combinations of terms count as intelligible or valid?",
+      "catalogue": "https://www.e-rara.ch/zut/content/titleinfo/3837251",
+      "catalogueType": "External source / bibliographic evidence",
+      "digital": "https://www.e-rara.ch/zut/content/titleinfo/3837251",
+      "status": "External digitised edition",
+      "locator": "ETH-Bibliothek; DOI 10.3931/e-rara-12297; Rylands edition unverified",
+      "provenance": "External digitised edition"
+    },
+    {
+      "id": "maier",
+      "title": "Michael Maier — Atalanta fugiens",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "1617/1618",
+      "description": "Emblems, epigrams, discourse and fugues make this alchemical work a multimodal encounter. The modern edition permits listening and visual rearrangement, giving a concrete example of digital scholarship as interface design.",
+      "question": "What can rhythm, visual juxtaposition and verbal interpretation reveal together?",
+      "catalogue": "https://lib.brown.edu/budp-publications/furnace-and-fugue",
+      "catalogueType": "External source / bibliographic evidence",
+      "digital": "https://furnaceandfugue.org/atalanta-fugiens/",
+      "status": "External digital edition",
+      "locator": "Brown University / Furnace and Fugue; Rylands edition unverified",
+      "provenance": "External digital edition"
+    },
+    {
+      "id": "comenius",
+      "title": "Comenius — Orbis sensualium pictus",
+      "level": "Object",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "1658; later English editions",
+      "description": "Comenius pairs pictures with labelled words and scenes of everyday life. This pedagogical design directs attention to relationships between language, sensory experience and practice.",
+      "question": "How does pointing, naming and doing transform a learner’s understanding of an image?",
+      "catalogue": "https://www.loc.gov/item/2015660210/",
+      "catalogueType": "External source / bibliographic evidence",
+      "digital": "https://www.loc.gov/item/unk84036847/",
+      "status": "External digitised edition",
+      "locator": "Library of Congress records; digital later edition; Rylands holding unverified",
+      "provenance": "External digitised edition"
+    },
+    {
+      "id": "leibniz",
+      "title": "Leibniz — Dissertatio de arte combinatoria",
+      "level": "Object",
+      "lenses": [
+        "Word",
+        "Orientation",
+        "Image"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "1666",
+      "description": "Leibniz investigates combination and permutation as foundations for an art of discovery. His programme provides a historical comparison with symbolic computation, without identifying mathematical possibility with warranted knowledge.",
+      "question": "What is the difference between enumerating a possibility and finding a meaningful relation?",
+      "catalogue": "https://catalogue.bnf.fr/ark:/12148/cb307812450",
+      "catalogueType": "External source / bibliographic evidence",
+      "digital": "https://sourcelibrary.org/book/dissertatio-de-arte-combinatoria-1666-first-edition-leibniz",
+      "status": "External digitised edition",
+      "locator": "BnF bibliographic record; external scan; Rylands edition unverified",
+      "provenance": "External digitised edition"
+    },
+    {
+      "id": "llull-chivalry",
+      "title": "Llull — The Book of the Order of Chivalry (Caxton)",
+      "level": "Object",
+      "lenses": [
+        "Word",
+        "Action",
+        "Orientation"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "c.1484",
+      "description": "Caxton translated Llull’s chivalric treatise through a French version. It is a different work from the Art: a practical programme of formation and ethical conduct.",
+      "question": "How does the ordering of knowledge become the ordering of conduct?",
+      "catalogue": "https://archive.org/details/catalogueofbooks00john",
+      "catalogueType": "Rylands collection evidence / research",
+      "digital": "https://www.loc.gov/item/49035010/",
+      "status": "Rylands holding; historical catalogue",
+      "locator": "Historical Rylands printed catalogue, Caxton entry; LOC digital later edition, not Rylands; verify current shelfmark",
+      "provenance": "Rylands holding; historical catalogue"
+    },
+    {
+      "id": "yates",
+      "title": "Frances Yates — Lullism and the art of memory",
+      "level": "Concept",
+      "lenses": [
+        "Word",
+        "Image",
+        "Orientation"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "1954–1966",
+      "description": "Yates investigated Llull, Camillo, Bruno and the history of memory arts. Her historical synthesis supplies an explicit Warburgian connection, but subsequent research has revised parts of that account.",
+      "question": "How should scholarship itself alter the arrangement of a knowledge atlas?",
+      "catalogue": "https://doi.org/10.2307/750135",
+      "catalogueType": "External source / bibliographic evidence",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "Warburg intellectual provenance; external scholarship",
+      "provenance": "Interpretive"
+    },
+    {
+      "id": "technologies",
+      "title": "Technologies of thinking",
+      "level": "Concept",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "Cross-period",
+      "description": "Wheels, theatres, dream journeys, diagrams and interfaces structure possibilities for inquiry. Compare their purposes, epistemic standards and exclusions rather than treating them as a single historical lineage.",
+      "question": "How does changing the form of presentation change what can be thought?",
+      "catalogue": "",
+      "catalogueType": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "",
+      "provenance": "Interpretive"
+    },
+    {
+      "id": "combinations",
+      "title": "Combinatorial possibility and judgement",
+      "level": "Concept",
+      "lenses": [
+        "Word",
+        "Orientation",
+        "Image"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "Cross-period",
+      "description": "A system can enumerate relations without evaluating their truth or relevance. Compare generated questions with evidence and the judgement of a reader.",
+      "question": "What additional constraints turn a combination into an investigation?",
+      "catalogue": "",
+      "catalogueType": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "",
+      "provenance": "Interpretive"
+    },
+    {
+      "id": "thresholds",
+      "title": "Thresholds, desire and disorientation",
+      "level": "Concept",
+      "lenses": [
+        "Image",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "Cross-period",
+      "description": "A doorway, unfamiliar image or unexpected neighbour can interrupt a settled interpretation. Disorientation may be productive but may also block access.",
+      "question": "When does a changed orientation open a possibility rather than merely confuse?",
+      "catalogue": "",
+      "catalogueType": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "",
+      "provenance": "Interpretive"
+    },
+    {
+      "id": "memoryplaces",
+      "title": "Spatial memory and the architecture of attention",
+      "level": "Concept",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "Cross-period",
+      "description": "A spatial arrangement can support recall, analogy and coordination. Its usefulness depends on the person, purpose and cultural context.",
+      "question": "What relationships are created or concealed by placing knowledge in a particular order?",
+      "catalogue": "",
+      "catalogueType": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "",
+      "provenance": "Interpretive"
+    },
+    {
+      "id": "thinkingq",
+      "title": "Can an interface transform its own conditions of inquiry?",
+      "level": "Question",
+      "lenses": [
+        "Image",
+        "Word",
+        "Orientation",
+        "Action"
+      ],
+      "topic": "Technologies of thinking",
+      "date": "Cross-period",
+      "description": "Compare a fixed list, a combinatorial wheel, a spatial theatre and an open journey. Allow a revised question to change the arrangement itself.",
+      "question": "What changes in the learner, the available choices and the knowledge representation during inquiry?",
+      "catalogue": "",
+      "catalogueType": "",
+      "digital": "",
+      "status": "Interpretive",
+      "locator": "",
+      "provenance": "Interpretive"
+    }
+  ],
+  "trails": [
+    {
+      "title": "From the anatomical figure to the clinical gaze",
+      "ids": [
+        "vesalius",
+        "representation",
+        "galen",
+        "spratt",
+        "anatomytheatre",
+        "endoscope",
+        "isherwood",
+        "evidence"
+      ],
+      "summary": "Compare ways of making internal bodies visible, before asking how images acquire clinical authority."
+    },
+    {
+      "title": "From plant image to the politics of life",
+      "ids": [
+        "herbal",
+        "fuchs",
+        "linnaeus",
+        "plants",
+        "wardlaw",
+        "pharma",
+        "knowledge"
+      ],
+      "summary": "Move from recognising plants to naming them, using them and directing research."
+    },
+    {
+      "title": "From the microscope to public health",
+      "ids": [
+        "baker",
+        "scale",
+        "frankland",
+        "stirland",
+        "moh",
+        "collective",
+        "health"
+      ],
+      "summary": "Compare observation at different scales and the transition to institutional action."
+    },
+    {
+      "title": "Work, illness and industrial Manchester",
+      "ids": [
+        "industry",
+        "hird",
+        "factory",
+        "maps",
+        "work",
+        "moh",
+        "health"
+      ],
+      "summary": "Read industrial records alongside medical inspection and population-level action."
+    },
+    {
+      "title": "From body and soul to neuroscience",
+      "ids": [
+        "body-soul",
+        "galen",
+        "mind",
+        "elliot",
+        "campion",
+        "jefferson",
+        "life"
+      ],
+      "summary": "Compare historical explanatory frameworks without treating them as a simple linear progression."
+    },
+    {
+      "title": "Reproduction, education and authority",
+      "ids": [
+        "spratt",
+        "obgyn",
+        "medicalprint",
+        "stopes",
+        "autonomy",
+        "knowledge"
+      ],
+      "summary": "Explore the interplay of teaching, clinical expertise and reproductive politics."
+    },
+    {
+      "title": "From classification to evolution",
+      "ids": [
+        "natural",
+        "linnaeus",
+        "darwin",
+        "hickson",
+        "marshall",
+        "classification",
+        "life"
+      ],
+      "summary": "Ask how visual difference, naming, development and historical change relate."
+    },
+    {
+      "title": "From sensory difference to participation",
+      "ids": [
+        "deaf",
+        "henshaws",
+        "participation",
+        "social",
+        "health"
+      ],
+      "summary": "Distinguish clinical descriptions, education, charity and the organisation of social life."
+    },
+    {
+      "title": "Knowledge across languages and cultures",
+      "ids": [
+        "galen",
+        "arabic",
+        "persian",
+        "hebrew",
+        "translation",
+        "magic",
+        "knowledge"
+      ],
+      "summary": "Trace translation, interpretation and different systems of meaning without assuming equivalence."
+    },
+    {
+      "title": "The alchemical labyrinth and the learning journey",
+      "ids": [
+        "alchemy-lab",
+        "alchemy-hand",
+        "vesalius",
+        "symbol",
+        "warburg",
+        "bateson",
+        "learningq"
+      ],
+      "summary": "Compare embodied symbols and diagrams of transformation with a modern question about how learning changes."
+    },
+    {
+      "title": "Wonder, monsters and the classification of life",
+      "ids": [
+        "qazvini",
+        "beatus",
+        "elephant",
+        "natural",
+        "linnaeus",
+        "wonder",
+        "cosmosq"
+      ],
+      "summary": "Explore coexisting visual orders without reducing cosmography to defective science."
+    },
+    {
+      "title": "From celestial diagram to mathematical morphogenesis",
+      "ids": [
+        "proliano",
+        "syriac44",
+        "mathematics",
+        "dalton",
+        "turing",
+        "process",
+        "life"
+      ],
+      "summary": "Compare ways of representing order, prediction and generated form."
+    },
+    {
+      "title": "The history of seeing and the history of knowing",
+      "ids": [
+        "jevonsphoto",
+        "photography",
+        "observer",
+        "gombrich",
+        "panofsky",
+        "isherwood",
+        "evidence"
+      ],
+      "summary": "Track the shift from optical records to historical and diagnostic interpretation."
+    },
+    {
+      "title": "Education, health and the civic university",
+      "ids": [
+        "kay",
+        "fielden",
+        "ancoats",
+        "university",
+        "dewey",
+        "sociallearning",
+        "learningq"
+      ],
+      "summary": "Use Manchester archives to explore educational reform, social conditions and the design of learning institutions."
+    },
+    {
+      "title": "The notebook as evidence of learning",
+      "ids": [
+        "adamson",
+        "medicalms",
+        "letterham",
+        "ham",
+        "pask",
+        "design",
+        "learningq"
+      ],
+      "summary": "Follow traces of learning, translation and the collaborative production of knowledge."
+    },
+    {
+      "title": "From music notation to coordinated action",
+      "ids": [
+        "antiphoner",
+        "embodied",
+        "spratt",
+        "polanyi",
+        "pask",
+        "vygotsky",
+        "sociallearning"
+      ],
+      "summary": "Compare how signs become meaningful in embodied, relational practice."
+    },
+    {
+      "title": "The biology of intellectual movement",
+      "ids": [
+        "alexander",
+        "turing",
+        "marshall",
+        "torday",
+        "ashby",
+        "bateson",
+        "learningq"
+      ],
+      "summary": "Investigate possible analogies between emergence, physiological coordination and changing learning contexts, not a proven causal theory."
+    },
+    {
+      "title": "Signs of illness: from urine colour to population health",
+      "ids": [
+        "urin",
+        "sphygmo",
+        "stirland",
+        "ancoats",
+        "collective",
+        "health"
+      ],
+      "summary": "Follow transformations of evidence across individual, instrumental and collective levels."
+    },
+    {
+      "title": "From Llull’s wheel to a changing question",
+      "ids": [
+        "llull",
+        "combinations",
+        "kircher",
+        "leibniz",
+        "turing",
+        "thinkingq"
+      ],
+      "summary": "Compare possibility, judgement and the changing constraints of inquiry."
+    },
+    {
+      "title": "Poliphilo: wandering, seeing and interpreting",
+      "ids": [
+        "poliphilo",
+        "thresholds",
+        "poliphilo-met",
+        "panofsky",
+        "alchemy-lab",
+        "learningq"
+      ],
+      "summary": "Encounter thresholds and compare the questions they make possible."
+    },
+    {
+      "title": "The memory theatre and the Rylands Christie Collection",
+      "ids": [
+        "camillo",
+        "christie",
+        "camillo-ms",
+        "yates",
+        "bruno",
+        "memoryplaces",
+        "warburg"
+      ],
+      "summary": "Move between a historical design, manuscript evidence and its later interpretation."
+    },
+    {
+      "title": "Macrocosm, microcosm and biological explanation",
+      "ids": [
+        "fludd",
+        "alchemy-hand",
+        "vesalius",
+        "scale",
+        "turing",
+        "life"
+      ],
+      "summary": "Distinguish historical correspondences from causal models of living form."
+    },
+    {
+      "title": "Images, words, music and the practices of learning",
+      "ids": [
+        "maier",
+        "antiphoner",
+        "embodied",
+        "comenius",
+        "spratt",
+        "kay",
+        "sociallearning"
+      ],
+      "summary": "Compare modes of coordination in knowledge presentation."
+    }
+  ],
+  "relations": [
+    [
+      "vesalius",
+      "galen",
+      "Compare visual anatomy with an explanation of bodily purpose."
+    ],
+    [
+      "vesalius",
+      "spratt",
+      "Compare a staged figure with a layered teaching model."
+    ],
+    [
+      "spratt",
+      "stopes",
+      "Move from visual instruction to reproductive authority and politics."
+    ],
+    [
+      "herbal",
+      "fuchs",
+      "Compare printed plant identification and practical uses."
+    ],
+    [
+      "fuchs",
+      "thornton",
+      "Compare different conventions of botanical illustration."
+    ],
+    [
+      "linnaeus",
+      "darwin",
+      "Compare naming and classification with historical change."
+    ],
+    [
+      "baker",
+      "stirland",
+      "Compare instruments of observation with institutional laboratory work; not a claimed direct lineage."
+    ],
+    [
+      "frankland",
+      "stirland",
+      "Compare chemical and microbiological knowledge as resources for population health."
+    ],
+    [
+      "moh",
+      "factory",
+      "Compare municipal public health and industrial medical regulation."
+    ],
+    [
+      "hird",
+      "industry",
+      "Read health inspection beside records of production."
+    ],
+    [
+      "wardlaw",
+      "stopes",
+      "Compare distinct relationships between biological expertise and social power."
+    ],
+    [
+      "elliot",
+      "campion",
+      "Investigate the documented correspondence on neurophysiology and consciousness."
+    ],
+    [
+      "jefferson",
+      "isherwood",
+      "Compare surgical and diagnostic perspectives on the body."
+    ],
+    [
+      "deaf",
+      "henshaws",
+      "Compare institutional responses to sensory difference."
+    ],
+    [
+      "mmc",
+      "mms",
+      "Compare a collected history of medicine with records of its professional organisation."
+    ],
+    [
+      "maps",
+      "moh",
+      "Compare spatial context with records of public health decisions."
+    ],
+    [
+      "body-soul",
+      "galen",
+      "Compare historical accounts of the body and its functions."
+    ],
+    [
+      "endoscope",
+      "anatomytheatre",
+      "Compare teaching environments and technical ways of seeing."
+    ],
+    [
+      "dalton",
+      "frankland",
+      "Compare the formulation of material explanations with chemical investigations of public health."
+    ],
+    [
+      "herbal",
+      "medicalprint",
+      "This edition belongs to the early Medical Printed Collections."
+    ],
+    [
+      "spratt",
+      "medicalprint",
+      "This edition belongs to the post-1800 Medical Printed Collections."
+    ],
+    [
+      "galen",
+      "arabic",
+      "This manuscript belongs to the Arabic Manuscripts collection."
+    ],
+    [
+      "fuchs",
+      "natural",
+      "The natural history collection includes this botanical edition."
+    ],
+    [
+      "thornton",
+      "natural",
+      "The natural history collection includes this botanical work."
+    ],
+    [
+      "vesalius",
+      "medicalprint",
+      "Locate the printed anatomical work within the medical holdings."
+    ],
+    [
+      "endoscope",
+      "instruments",
+      "Move from a specific instrument to the related museum digital selection."
+    ],
+    [
+      "representation",
+      "vesalius",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "representation",
+      "spratt",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "representation",
+      "isherwood",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "representation",
+      "endoscope",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "representation",
+      "visual",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "classification",
+      "natural",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "classification",
+      "linnaeus",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "classification",
+      "darwin",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "classification",
+      "hickson",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "classification",
+      "marshall",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "classification",
+      "museum",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "translation",
+      "galen",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "translation",
+      "arabic",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "translation",
+      "hebrew",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "translation",
+      "persian",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "translation",
+      "greek",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "translation",
+      "bullock",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "translation",
+      "body-soul",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "scale",
+      "baker",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "scale",
+      "pathology",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "scale",
+      "dalton",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "scale",
+      "stirland",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "scale",
+      "elliot",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "environment",
+      "frankland",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "environment",
+      "dawkins",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "environment",
+      "maps",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "environment",
+      "wardlaw",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "environment",
+      "industry",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "environment",
+      "moh",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "collective",
+      "mmc",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "collective",
+      "mms",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "collective",
+      "moh",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "collective",
+      "stirland",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "collective",
+      "paediatric",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "collective",
+      "social",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "work",
+      "hird",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "work",
+      "factory",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "work",
+      "industry",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "work",
+      "moh",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "work",
+      "frankland",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "autonomy",
+      "spratt",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "autonomy",
+      "stopes",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "autonomy",
+      "obgyn",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "autonomy",
+      "medicalprint",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "mind",
+      "body-soul",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "mind",
+      "elliot",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "mind",
+      "campion",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "mind",
+      "jefferson",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "mind",
+      "galen",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "participation",
+      "deaf",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "participation",
+      "henshaws",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "participation",
+      "social",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "participation",
+      "platt",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "plants",
+      "herbal",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "plants",
+      "fuchs",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "plants",
+      "thornton",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "plants",
+      "wardlaw",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "plants",
+      "botanical",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "plants",
+      "pharma",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "matter",
+      "dalton",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "matter",
+      "partington",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "matter",
+      "roscoe",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "matter",
+      "frankland",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "matter",
+      "baker",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "health",
+      "collective",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "health",
+      "work",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "health",
+      "environment",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "health",
+      "participation",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "health",
+      "mind",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "life",
+      "classification",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "life",
+      "scale",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "life",
+      "plants",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "life",
+      "matter",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "life",
+      "mind",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "evidence",
+      "representation",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "evidence",
+      "translation",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "evidence",
+      "scale",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "evidence",
+      "collective",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "evidence",
+      "autonomy",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "knowledge",
+      "translation",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "knowledge",
+      "autonomy",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "knowledge",
+      "participation",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "knowledge",
+      "work",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "knowledge",
+      "plants",
+      "Move between this broader question and a more specific theme or source; test the connection."
+    ],
+    [
+      "wonder",
+      "qazvini",
+      "Use this source to test the broader question: What does a wondrous exception do to a classificatory system?"
+    ],
+    [
+      "wonder",
+      "qazvini2",
+      "Use this source to test the broader question: What does a wondrous exception do to a classificatory system?"
+    ],
+    [
+      "wonder",
+      "beatus",
+      "Use this source to test the broader question: What does a wondrous exception do to a classificatory system?"
+    ],
+    [
+      "wonder",
+      "proliano",
+      "Use this source to test the broader question: What does a wondrous exception do to a classificatory system?"
+    ],
+    [
+      "wonder",
+      "syriac44",
+      "Use this source to test the broader question: What does a wondrous exception do to a classificatory system?"
+    ],
+    [
+      "symbol",
+      "alchemy",
+      "Use this source to test the broader question: How do signs encode operations, and how does their meaning depend on a tradition?"
+    ],
+    [
+      "symbol",
+      "alchemy-lab",
+      "Use this source to test the broader question: How do signs encode operations, and how does their meaning depend on a tradition?"
+    ],
+    [
+      "symbol",
+      "alchemy-hand",
+      "Use this source to test the broader question: How do signs encode operations, and how does their meaning depend on a tradition?"
+    ],
+    [
+      "symbol",
+      "alchemy-fire",
+      "Use this source to test the broader question: How do signs encode operations, and how does their meaning depend on a tradition?"
+    ],
+    [
+      "symbol",
+      "alchemy-latin",
+      "Use this source to test the broader question: How do signs encode operations, and how does their meaning depend on a tradition?"
+    ],
+    [
+      "symbol",
+      "dalton",
+      "Use this source to test the broader question: How do signs encode operations, and how does their meaning depend on a tradition?"
+    ],
+    [
+      "symbol",
+      "turing",
+      "Use this source to test the broader question: How do signs encode operations, and how does their meaning depend on a tradition?"
+    ],
+    [
+      "visualproof",
+      "proliano",
+      "Use this source to test the broader question: What makes a diagram an argument rather than an ornament?"
+    ],
+    [
+      "visualproof",
+      "mathematics",
+      "Use this source to test the broader question: What makes a diagram an argument rather than an ornament?"
+    ],
+    [
+      "visualproof",
+      "vesalius",
+      "Use this source to test the broader question: What makes a diagram an argument rather than an ornament?"
+    ],
+    [
+      "visualproof",
+      "spratt",
+      "Use this source to test the broader question: What makes a diagram an argument rather than an ornament?"
+    ],
+    [
+      "visualproof",
+      "sphygmo",
+      "Use this source to test the broader question: What makes a diagram an argument rather than an ornament?"
+    ],
+    [
+      "embodied",
+      "antiphoner",
+      "Use this source to test the broader question: What does the learner have to do to understand a sign?"
+    ],
+    [
+      "embodied",
+      "spratt",
+      "Use this source to test the broader question: What does the learner have to do to understand a sign?"
+    ],
+    [
+      "embodied",
+      "elephant",
+      "Use this source to test the broader question: What does the learner have to do to understand a sign?"
+    ],
+    [
+      "embodied",
+      "drugjar",
+      "Use this source to test the broader question: What does the learner have to do to understand a sign?"
+    ],
+    [
+      "embodied",
+      "polanyi",
+      "Use this source to test the broader question: What does the learner have to do to understand a sign?"
+    ],
+    [
+      "embodied",
+      "pask",
+      "Use this source to test the broader question: What does the learner have to do to understand a sign?"
+    ],
+    [
+      "learning",
+      "warburg",
+      "Use this source to test the broader question: When is movement between perspectives a transformation of understanding?"
+    ],
+    [
+      "learning",
+      "panofsky",
+      "Use this source to test the broader question: When is movement between perspectives a transformation of understanding?"
+    ],
+    [
+      "learning",
+      "bateson",
+      "Use this source to test the broader question: When is movement between perspectives a transformation of understanding?"
+    ],
+    [
+      "learning",
+      "dewey",
+      "Use this source to test the broader question: When is movement between perspectives a transformation of understanding?"
+    ],
+    [
+      "learning",
+      "pask",
+      "Use this source to test the broader question: When is movement between perspectives a transformation of understanding?"
+    ],
+    [
+      "learning",
+      "alexander",
+      "Use this source to test the broader question: When is movement between perspectives a transformation of understanding?"
+    ],
+    [
+      "learning",
+      "adamson",
+      "Use this source to test the broader question: When is movement between perspectives a transformation of understanding?"
+    ],
+    [
+      "learning",
+      "turing",
+      "Use this source to test the broader question: When is movement between perspectives a transformation of understanding?"
+    ],
+    [
+      "feedback",
+      "gombrich",
+      "Use this source to test the broader question: How do we know when an interpretation needs to change?"
+    ],
+    [
+      "feedback",
+      "ashby",
+      "Use this source to test the broader question: How do we know when an interpretation needs to change?"
+    ],
+    [
+      "feedback",
+      "peirce",
+      "Use this source to test the broader question: How do we know when an interpretation needs to change?"
+    ],
+    [
+      "feedback",
+      "turing",
+      "Use this source to test the broader question: How do we know when an interpretation needs to change?"
+    ],
+    [
+      "feedback",
+      "ancoats",
+      "Use this source to test the broader question: How do we know when an interpretation needs to change?"
+    ],
+    [
+      "feedback",
+      "dewey",
+      "Use this source to test the broader question: How do we know when an interpretation needs to change?"
+    ],
+    [
+      "sociallearning",
+      "kay",
+      "Use this source to test the broader question: How do relationships make intellectual movement possible?"
+    ],
+    [
+      "sociallearning",
+      "gluckman",
+      "Use this source to test the broader question: How do relationships make intellectual movement possible?"
+    ],
+    [
+      "sociallearning",
+      "university",
+      "Use this source to test the broader question: How do relationships make intellectual movement possible?"
+    ],
+    [
+      "sociallearning",
+      "rylandsarchive",
+      "Use this source to test the broader question: How do relationships make intellectual movement possible?"
+    ],
+    [
+      "sociallearning",
+      "ham",
+      "Use this source to test the broader question: How do relationships make intellectual movement possible?"
+    ],
+    [
+      "sociallearning",
+      "letterham",
+      "Use this source to test the broader question: How do relationships make intellectual movement possible?"
+    ],
+    [
+      "sociallearning",
+      "vygotsky",
+      "Use this source to test the broader question: How do relationships make intellectual movement possible?"
+    ],
+    [
+      "sociallearning",
+      "pask",
+      "Use this source to test the broader question: How do relationships make intellectual movement possible?"
+    ],
+    [
+      "observer",
+      "jevonsphoto",
+      "Use this source to test the broader question: What distinction has made a phenomenon visible?"
+    ],
+    [
+      "observer",
+      "jevonsalbum",
+      "Use this source to test the broader question: What distinction has made a phenomenon visible?"
+    ],
+    [
+      "observer",
+      "photography",
+      "Use this source to test the broader question: What distinction has made a phenomenon visible?"
+    ],
+    [
+      "observer",
+      "urin",
+      "Use this source to test the broader question: What distinction has made a phenomenon visible?"
+    ],
+    [
+      "observer",
+      "isherwood",
+      "Use this source to test the broader question: What distinction has made a phenomenon visible?"
+    ],
+    [
+      "observer",
+      "luhmann",
+      "Use this source to test the broader question: What distinction has made a phenomenon visible?"
+    ],
+    [
+      "process",
+      "alchemy-fire",
+      "Use this source to test the broader question: What do sequences reveal that a single image cannot?"
+    ],
+    [
+      "process",
+      "turing",
+      "Use this source to test the broader question: What do sequences reveal that a single image cannot?"
+    ],
+    [
+      "process",
+      "marshall",
+      "Use this source to test the broader question: What do sequences reveal that a single image cannot?"
+    ],
+    [
+      "process",
+      "darwin",
+      "Use this source to test the broader question: What do sequences reveal that a single image cannot?"
+    ],
+    [
+      "process",
+      "torday",
+      "Use this source to test the broader question: What do sequences reveal that a single image cannot?"
+    ],
+    [
+      "process",
+      "antiphoner",
+      "Use this source to test the broader question: What do sequences reveal that a single image cannot?"
+    ],
+    [
+      "design",
+      "bookhistory",
+      "Use this source to test the broader question: How do juxtaposition, order, and access change the possible moves of a reader?"
+    ],
+    [
+      "design",
+      "textimage",
+      "Use this source to test the broader question: How do juxtaposition, order, and access change the possible moves of a reader?"
+    ],
+    [
+      "design",
+      "rylandsarchive",
+      "Use this source to test the broader question: How do juxtaposition, order, and access change the possible moves of a reader?"
+    ],
+    [
+      "design",
+      "warburg",
+      "Use this source to test the broader question: How do juxtaposition, order, and access change the possible moves of a reader?"
+    ],
+    [
+      "design",
+      "panofsky",
+      "Use this source to test the broader question: How do juxtaposition, order, and access change the possible moves of a reader?"
+    ],
+    [
+      "design",
+      "cassirer",
+      "Use this source to test the broader question: How do juxtaposition, order, and access change the possible moves of a reader?"
+    ],
+    [
+      "design",
+      "computing",
+      "Use this source to test the broader question: How do juxtaposition, order, and access change the possible moves of a reader?"
+    ],
+    [
+      "learningq",
+      "learning",
+      "Use this source to test the broader question: What can we observe about our own movement between concrete evidence and general ideas?"
+    ],
+    [
+      "learningq",
+      "feedback",
+      "Use this source to test the broader question: What can we observe about our own movement between concrete evidence and general ideas?"
+    ],
+    [
+      "learningq",
+      "sociallearning",
+      "Use this source to test the broader question: What can we observe about our own movement between concrete evidence and general ideas?"
+    ],
+    [
+      "learningq",
+      "design",
+      "Use this source to test the broader question: What can we observe about our own movement between concrete evidence and general ideas?"
+    ],
+    [
+      "learningq",
+      "observer",
+      "Use this source to test the broader question: What can we observe about our own movement between concrete evidence and general ideas?"
+    ],
+    [
+      "cosmosq",
+      "wonder",
+      "Use this source to test the broader question: When do representations of the cosmos become tools for action or explanation?"
+    ],
+    [
+      "cosmosq",
+      "symbol",
+      "Use this source to test the broader question: When do representations of the cosmos become tools for action or explanation?"
+    ],
+    [
+      "cosmosq",
+      "visualproof",
+      "Use this source to test the broader question: When do representations of the cosmos become tools for action or explanation?"
+    ],
+    [
+      "cosmosq",
+      "process",
+      "Use this source to test the broader question: When do representations of the cosmos become tools for action or explanation?"
+    ],
+    [
+      "cosmosq",
+      "classification",
+      "Use this source to test the broader question: When do representations of the cosmos become tools for action or explanation?"
+    ],
+    [
+      "copernicus",
+      "proliano",
+      "Compare celestial diagrams and a change in astronomical framing; inspect the calculations and annotations."
+    ],
+    [
+      "copernicus",
+      "adamson",
+      "Compare a reader's annotations with a student's philosophical notes."
+    ],
+    [
+      "haggadah",
+      "antiphoner",
+      "Compare the role of notation and recurring ritual in shared memory."
+    ],
+    [
+      "haggadah",
+      "biblefig",
+      "Compare distinct religious traditions of visual narrative without treating them as equivalent."
+    ],
+    [
+      "alchemy-hand",
+      "vesalius",
+      "Two bodily maps: symbolic correspondences versus anatomical organisation."
+    ],
+    [
+      "alchemy-lab",
+      "warburg",
+      "Compare a symbolic path of transformation with the deliberately re-arrangeable picture atlas; no historical influence asserted."
+    ],
+    [
+      "alchemy",
+      "partington",
+      "Compare alchemical writings with historical chemistry; do not assume a simple progression from magic to science."
+    ],
+    [
+      "alchemy",
+      "dalton",
+      "Contrast the evidential roles of symbolic signs and atom-based explanations."
+    ],
+    [
+      "qazvini",
+      "natural",
+      "Compare representations of living forms within cosmography and printed natural history."
+    ],
+    [
+      "qazvini",
+      "elephant",
+      "Compare animal images and practical knowledge of animal care."
+    ],
+    [
+      "qazvini",
+      "beatus",
+      "Compare religious and cosmographical visual orders without treating their traditions as interchangeable."
+    ],
+    [
+      "proliano",
+      "syriac44",
+      "Compare how different manuscript traditions organise celestial knowledge."
+    ],
+    [
+      "proliano",
+      "mathematics",
+      "A diagram can relate quantities and spatial forms; examine its text and conventions."
+    ],
+    [
+      "syriac44",
+      "galen",
+      "Compare knowledge transmission and the organisation of natural philosophy across languages."
+    ],
+    [
+      "pali",
+      "herbal",
+      "Compare writing materials and the transmission of plant or medical knowledge."
+    ],
+    [
+      "urin",
+      "sphygmo",
+      "Historical sensory judgement and an instrument-produced trace invite different modes of interpretation."
+    ],
+    [
+      "sphygmo",
+      "stirland",
+      "Compare a recorded individual physiological sign with institutional production of population evidence."
+    ],
+    [
+      "drugjar",
+      "herbal",
+      "Connect a material container and printed plant-based therapeutic knowledge."
+    ],
+    [
+      "photography",
+      "isherwood",
+      "Compare photographic selection and diagnostic imaging as constructed views."
+    ],
+    [
+      "jevonsphoto",
+      "jevons",
+      "The photographic album is part of Jevons’s archival record."
+    ],
+    [
+      "jevonsalbum",
+      "jevonsphoto",
+      "Compare selection and sequence between albums."
+    ],
+    [
+      "citymap",
+      "ancoats",
+      "Compare geographical abstraction with residents’ reported experiences."
+    ],
+    [
+      "ancoats",
+      "settlement",
+      "The Settlement undertook this survey; its archive supplies context."
+    ],
+    [
+      "ancoats",
+      "moh",
+      "Compare social descriptions with public health decision-making."
+    ],
+    [
+      "ancoats",
+      "gluckman",
+      "Compare situated observation and social inquiry, not direct collaboration."
+    ],
+    [
+      "kay",
+      "hird",
+      "Compare educational and public health reform with industrial health inspection."
+    ],
+    [
+      "kay",
+      "fielden",
+      "Compare social and educational reform with factory reform."
+    ],
+    [
+      "kay",
+      "dewey",
+      "A historical archive of public education alongside a later philosophy of education; no causal link claimed."
+    ],
+    [
+      "adamson",
+      "alexander",
+      "Compare different generations of Manchester philosophy through actual papers."
+    ],
+    [
+      "alexander",
+      "torday",
+      "Compare emergentist philosophy with evolutionary physiology; analogy not intellectual lineage."
+    ],
+    [
+      "turing",
+      "darwin",
+      "Compare evolutionary explanation with a mathematical account of form generation."
+    ],
+    [
+      "turing",
+      "wardlaw",
+      "Compare models of plant patterning with botanical research and its conditions."
+    ],
+    [
+      "turing",
+      "ashby",
+      "Compare mathematical accounts of organisation; no direct relation asserted here."
+    ],
+    [
+      "bookhistory",
+      "rylandsarchive",
+      "Study the design of a library through its own archive."
+    ],
+    [
+      "textimage",
+      "biblefig",
+      "A concrete example of visual and textual narrative."
+    ],
+    [
+      "textimage",
+      "antiphoner",
+      "Compare visual textual arrangement with notation for action."
+    ],
+    [
+      "letterham",
+      "ham",
+      "The letter is an item within this correspondence project."
+    ],
+    [
+      "letterham",
+      "adamson",
+      "Compare evidence of student transcription with historical student notes."
+    ],
+    [
+      "letterham",
+      "pask",
+      "Compare collaborative scholarly work with learning through conversation."
+    ],
+    [
+      "warburg",
+      "panofsky",
+      "Historically related iconological approaches; compare juxtaposition with levels of interpretation."
+    ],
+    [
+      "warburg",
+      "cassirer",
+      "Shared Hamburg intellectual milieu; compare different accounts of symbolic orientation."
+    ],
+    [
+      "panofsky",
+      "gombrich",
+      "Compare interpretation of cultural meaning with the revision of perceptual schemas."
+    ],
+    [
+      "panofsky",
+      "bateson",
+      "Analogy: both distinguish levels, but interpretive strata and learning categories are not equivalent."
+    ],
+    [
+      "dewey",
+      "bateson",
+      "Compare reflective inquiry and changes in the recognition of context."
+    ],
+    [
+      "bateson",
+      "ashby",
+      "Compare context and variety in cybernetic approaches; not equivalent theories."
+    ],
+    [
+      "pask",
+      "vygotsky",
+      "Compare relational accounts of learning without claiming direct derivation."
+    ],
+    [
+      "polanyi",
+      "spratt",
+      "A teaching model raises the question of what cannot be learned from text alone."
+    ],
+    [
+      "peirce",
+      "panofsky",
+      "Compare conjectural interpretation with historical controls on interpretation."
+    ],
+    [
+      "kuhn",
+      "classification",
+      "Compare historical changes in the categories through which biological evidence is understood."
+    ],
+    [
+      "luhmann",
+      "observer",
+      "Use distinctions as a lens for investigating how observations are constructed."
+    ],
+    [
+      "mathematics",
+      "lukas",
+      "Compare mathematical representation and formal reasoning."
+    ],
+    [
+      "computing",
+      "turing",
+      "The Turing papers offer a specific archive within a wider computing history."
+    ],
+    [
+      "llull",
+      "llull-ascent",
+      "Compare combination with ascending and descending levels of intellect."
+    ],
+    [
+      "llull",
+      "llull-chivalry",
+      "Compare Llull’s logical Art with ethical formation in a different work."
+    ],
+    [
+      "llull",
+      "pseudo-llull",
+      "Distinguish authentic works from later attribution and reception."
+    ],
+    [
+      "pseudo-llull",
+      "alchemy-latin",
+      "Same Rylands manuscript, approached through a different question; not an independent object."
+    ],
+    [
+      "poliphilo",
+      "poliphilo-met",
+      "Compare a confirmed Rylands holding with a separately held digitised copy."
+    ],
+    [
+      "poliphilo",
+      "thresholds",
+      "Read a dream encounter as an occasion to reconsider a question."
+    ],
+    [
+      "poliphilo",
+      "rylandsarchive",
+      "Compare imagined architecture with the documented design of a real library."
+    ],
+    [
+      "poliphilo",
+      "alchemy-lab",
+      "Compare the wandering dream with the alchemical labyrinth; analogy, not evidence of influence."
+    ],
+    [
+      "poliphilo-met",
+      "panofsky",
+      "Describe the visual form, investigate motifs, then test cultural interpretations."
+    ],
+    [
+      "christie",
+      "camillo",
+      "Catalogue confirms the author is represented, not this particular edition."
+    ],
+    [
+      "christie",
+      "camillo-ms",
+      "Move from collection scope to a manuscript attested in Manchester scholarship."
+    ],
+    [
+      "christie",
+      "bruno",
+      "Catalogue confirms Bruno holdings, not a specific edition."
+    ],
+    [
+      "camillo",
+      "camillo-ms",
+      "Compare the printed theatre with its manuscript tradition."
+    ],
+    [
+      "camillo",
+      "camillo-petrarch",
+      "Move from a memory architecture to literary commentary by the same author."
+    ],
+    [
+      "camillo",
+      "memoryplaces",
+      "Use spatial arrangement as a model for recall."
+    ],
+    [
+      "camillo",
+      "bruno",
+      "Compare two memory arts; do not collapse their philosophical differences."
+    ],
+    [
+      "bruno",
+      "llull",
+      "Examine Bruno’s adaptation of Lullian techniques."
+    ],
+    [
+      "bruno",
+      "yates",
+      "Connect the work to Warburg scholarship on memory arts."
+    ],
+    [
+      "camillo",
+      "yates",
+      "Compare Yates’s interpretation with Manchester manuscript research."
+    ],
+    [
+      "llull",
+      "yates",
+      "Yates’s scholarship connects Lullism and Warburg intellectual history."
+    ],
+    [
+      "yates",
+      "warburg",
+      "Situate the history of memory arts within Warburg scholarship."
+    ],
+    [
+      "fludd",
+      "alchemy-hand",
+      "Compare bodily and cosmic correspondences."
+    ],
+    [
+      "fludd",
+      "scale",
+      "Contrast metaphysical correspondence with modern biological scales."
+    ],
+    [
+      "kircher",
+      "llull",
+      "Compare historical combinatorial projects and the purposes of their rules."
+    ],
+    [
+      "kircher",
+      "leibniz",
+      "Compare seventeenth-century combination programmes without assuming equivalence."
+    ],
+    [
+      "maier",
+      "antiphoner",
+      "Compare how musical notation coordinates attention and action."
+    ],
+    [
+      "maier",
+      "alchemy-fire",
+      "Compare transformation as a temporal and visual problem."
+    ],
+    [
+      "maier",
+      "embodied",
+      "Consider sound, gesture and reading as coordinated experience."
+    ],
+    [
+      "comenius",
+      "spratt",
+      "Compare picture-word instruction with layered anatomical teaching."
+    ],
+    [
+      "comenius",
+      "kay",
+      "Compare visual teaching and institutional educational reform without claiming direct influence."
+    ],
+    [
+      "leibniz",
+      "turing",
+      "Compare combinatorial inquiry and formal computation; no simple causal lineage asserted."
+    ],
+    [
+      "leibniz",
+      "combinations",
+      "Separate enumeration from evidential judgement."
+    ],
+    [
+      "llull",
+      "combinations",
+      "Use the wheel to formulate a question, then examine a source."
+    ],
+    [
+      "llull-ascent",
+      "learning",
+      "Compare metaphysical ascent with the editorial movement between specificity levels."
+    ],
+    [
+      "thresholds",
+      "learningq",
+      "Record a question that changes after an encounter."
+    ],
+    [
+      "memoryplaces",
+      "warburg",
+      "Compare a spatial mnemonic with associative image arrangement."
+    ],
+    [
+      "memoryplaces",
+      "design",
+      "Test what changes when the same resources are relocated."
+    ],
+    [
+      "thinkingq",
+      "feedback",
+      "Let an interpretation alter the next available moves."
+    ],
+    [
+      "thinkingq",
+      "knowledge",
+      "Ask who has the power to redesign an intellectual environment."
+    ],
+    [
+      "technologies",
+      "design",
+      "Connect the history of knowledge devices to current interface decisions."
+    ],
+    [
+      "technologies",
+      "llull",
+      "Compare the device’s historical purpose with the design of a present-day inquiry environment."
+    ],
+    [
+      "technologies",
+      "poliphilo",
+      "Compare the device’s historical purpose with the design of a present-day inquiry environment."
+    ],
+    [
+      "technologies",
+      "camillo",
+      "Compare the device’s historical purpose with the design of a present-day inquiry environment."
+    ],
+    [
+      "technologies",
+      "bruno",
+      "Compare the device’s historical purpose with the design of a present-day inquiry environment."
+    ],
+    [
+      "technologies",
+      "fludd",
+      "Compare the device’s historical purpose with the design of a present-day inquiry environment."
+    ],
+    [
+      "technologies",
+      "kircher",
+      "Compare the device’s historical purpose with the design of a present-day inquiry environment."
+    ],
+    [
+      "technologies",
+      "maier",
+      "Compare the device’s historical purpose with the design of a present-day inquiry environment."
+    ],
+    [
+      "technologies",
+      "comenius",
+      "Compare the device’s historical purpose with the design of a present-day inquiry environment."
+    ],
+    [
+      "technologies",
+      "leibniz",
+      "Compare the device’s historical purpose with the design of a present-day inquiry environment."
+    ],
+    [
+      "technologies",
+      "thinkingq",
+      "Compare the device’s historical purpose with the design of a present-day inquiry environment."
+    ],
+    [
+      "technologies",
+      "combinations",
+      "Compare the device’s historical purpose with the design of a present-day inquiry environment."
+    ],
+    [
+      "technologies",
+      "thresholds",
+      "Compare the device’s historical purpose with the design of a present-day inquiry environment."
+    ],
+    [
+      "technologies",
+      "memoryplaces",
+      "Compare the device’s historical purpose with the design of a present-day inquiry environment."
+    ]
+  ],
+  "plates": [
+    [
+      "copernicus",
+      null,
+      "Scientific",
+      "Annotated astronomical treatise; find diagrams in viewer"
+    ],
+    [
+      "haggadah",
+      35,
+      "Sacred / notation",
+      "Illustrated ritual text"
+    ],
+    [
+      "alchemy-hand",
+      27,
+      "Esoteric",
+      "A hand as a system of correspondences"
+    ],
+    [
+      "alchemy-lab",
+      17,
+      "Esoteric",
+      "A garden, apparatus and labyrinth"
+    ],
+    [
+      "alchemy",
+      19,
+      "Esoteric",
+      "A body within a cosmic order"
+    ],
+    [
+      "alchemy-fire",
+      142,
+      "Esoteric",
+      "Temporal transformation"
+    ],
+    [
+      "alchemy-latin",
+      1,
+      "Esoteric",
+      "A different manuscript compilation"
+    ],
+    [
+      "proliano",
+      1,
+      "Scientific",
+      "Astronomical geometry and illuminated page"
+    ],
+    [
+      "qazvini",
+      null,
+      "Naturalistic / cosmographic",
+      "Browse the illustrated cosmography; choose a creature"
+    ],
+    [
+      "qazvini2",
+      144,
+      "Naturalistic / cosmographic",
+      "Compare an alternative manuscript"
+    ],
+    [
+      "syriac44",
+      90,
+      "Esoteric / scientific",
+      "Zodiac section of a composite manuscript"
+    ],
+    [
+      "beatus",
+      10,
+      "Sacred",
+      "An apocalyptic image sequence"
+    ],
+    [
+      "elephant",
+      5,
+      "Naturalistic",
+      "Animal keeping and visual knowledge"
+    ],
+    [
+      "herbal",
+      null,
+      "Naturalistic",
+      "Printed plant knowledge"
+    ],
+    [
+      "spratt",
+      null,
+      "Medical",
+      "Layered medical teaching plate; browse pages"
+    ],
+    [
+      "galen",
+      6,
+      "Medical",
+      "Function and textual transmission"
+    ],
+    [
+      "body-soul",
+      6,
+      "Medical / philosophical",
+      "Body and soul manuscript"
+    ],
+    [
+      "urin",
+      3,
+      "Medical",
+      "Historical diagnostic text"
+    ],
+    [
+      "biblefig",
+      null,
+      "Sacred",
+      "Visual narrative"
+    ],
+    [
+      "antiphoner",
+      null,
+      "Notation",
+      "Signs for coordinated performance"
+    ],
+    [
+      "jevonsphoto",
+      77,
+      "Photographic",
+      "A landscape selected for an album"
+    ],
+    [
+      "jevonsalbum",
+      75,
+      "Photographic",
+      "Another selection from the Jevons albums"
+    ],
+    [
+      "citymap",
+      null,
+      "Cartographic",
+      "Spatial abstraction"
+    ],
+    [
+      "letterham",
+      null,
+      "Documentary",
+      "A manuscript letter and student transcription"
+    ],
+    [
+      "sphygmo",
+      null,
+      "Scientific / medical",
+      "Photograph of a recording instrument"
+    ],
+    [
+      "drugjar",
+      null,
+      "Material culture",
+      "Photograph of a pharmaceutical container"
+    ],
+    [
+      "poliphilo",
+      null,
+      "Rylands / external comparison",
+      "Seville copy of the 1499 edition, not Rylands"
+    ],
+    [
+      "poliphilo-met",
+      null,
+      "Rylands / external comparison",
+      "Met copy: architectural threshold"
+    ],
+    [
+      "llull",
+      null,
+      "Rylands / external comparison",
+      "Complutense edition; examine combinatorial figures"
+    ],
+    [
+      "llull-ascent",
+      null,
+      "Rylands / external comparison",
+      "Valencia edition; examine the ascent of intellect"
+    ],
+    [
+      "camillo-petrarch",
+      null,
+      "Rylands / external comparison",
+      "Rylands digitised literary commentary"
+    ],
+    [
+      "bruno",
+      null,
+      "Rylands / external comparison",
+      "Warburg external edition list"
+    ],
+    [
+      "fludd",
+      null,
+      "Rylands / external comparison",
+      "Wellcome external record"
+    ],
+    [
+      "kircher",
+      null,
+      "Rylands / external comparison",
+      "ETH external scan"
+    ],
+    [
+      "maier",
+      null,
+      "Rylands / external comparison",
+      "External multimedia edition"
+    ],
+    [
+      "comenius",
+      null,
+      "Rylands / external comparison",
+      "External Library of Congress edition"
+    ]
+  ]
+}
